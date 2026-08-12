@@ -75,7 +75,7 @@ export function AppLayout() {
 /** 应用入口：真实路由、认证上下文与现有 UI 状态上下文在此统一装配。 */
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AuthProvider>
         <AppProvider>
           <AppLayout />
