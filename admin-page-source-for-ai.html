@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>技能内享 · 管理后台（源码供美化）</title>
+<style>
+  :root{
+    --mist:#E3F4F8; --glass:rgba(255,255,255,0.72); --glass-thin:rgba(255,255,255,0.56);
+    --cyan:#7AAEC0; --cyan-deep:#2F6274; --ink:#3D6E7F; --ink-strong:#1f1f1f; --gold:#F0C28A; --gold-deep:#B08337;
+  }
+  *{box-sizing:border-box;} html,body{height:100%;}
+  body{margin:0;background-color:var(--mist);color:var(--ink-strong);
+    font-family:'Sarasa Gothic SC','Sarasa Gothic','PingFang SC','Microsoft YaHei','Hiragino Sans GB',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(60% 50% at 18% 12%, rgba(122,174,192,0.28), transparent 60%),
+      radial-gradient(55% 45% at 88% 22%, rgba(240,194,138,0.20), transparent 60%),
+      radial-gradient(50% 50% at 70% 92%, rgba(122,174,192,0.18), transparent 60%);}
+  .shell{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:20px 16px 40px;}
+  .glass{background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.6);box-shadow:0 10px 28px rgba(0,0,0,0.12);}
+  .ink{color:var(--ink-strong);} .sub{color:var(--ink);}
+  .fade-up{animation:mood-fade-up 320ms ease both;}
+  @keyframes mood-fade-up{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+  .panel{border-radius:28px;padding:24px 28px;}
+  @media(min-width:640px){.panel{padding:32px 40px;}}
+  .tag{display:inline-flex;align-items:center;gap:4px;border-radius:999px;font-weight:500;font-size:12px;padding:3px 10px;line-height:18px;}
+  .tag.cyan{background:rgba(122,174,192,0.18);color:#2F6274;border:1px solid rgba(122,174,192,0.45);}
+  .tag.gold{background:rgba(240,194,138,0.24);color:#8A5F22;border:1px solid rgba(240,194,138,0.55);}
+  .tag.muted{background:rgba(61,110,127,0.12);color:#3D6E7F;border:1px solid rgba(61,110,127,0.28);}
+  .tag.danger{background:rgba(210,112,95,0.16);color:#96382A;border:1px solid rgba(210,112,95,0.42);}
+  .tag.success{background:rgba(95,169,140,0.18);color:#2E6B54;border:1px solid rgba(95,169,140,0.45);}
+  .btn{border:0;border-radius:999px;font-size:13px;font-weight:700;padding:9px 16px;cursor:pointer;font-family:inherit;transition:.2s;}
+  .btn-primary{background:linear-gradient(135deg,#7AAEC0,#5EC7D9);color:#fff;}
+  .btn-outline{background:rgba(255,255,255,0.6);color:var(--cyan-deep);box-shadow:inset 0 0 0 1px rgba(122,174,192,0.5);}
+  .btn-danger{background:rgba(255,255,255,0.6);color:#96382A;box-shadow:inset 0 0 0 1px rgba(210,112,95,0.5);}
+  .stat-card{border-radius:16px;padding:12px 16px;background:rgba(255,255,255,0.55);border:1px solid rgba(255,255,255,0.6);}
+  .row{border-radius:20px;padding:16px;background:rgba(255,255,255,0.58);border:1px solid rgba(255,255,255,0.6);display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;}
+  .filter-pill{border:0;border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;font-family:inherit;
+    background:rgba(255,255,255,0.56);color:var(--ink);}
+  .filter-pill.active{background:rgba(122,174,192,0.26);color:#2F6274;font-weight:700;box-shadow:inset 0 0 0 1px rgba(122,174,192,0.55);}
+  .chip-word{background:rgba(210,112,95,0.14);color:#96382A;border:1px solid rgba(210,112,95,0.36);border-radius:999px;padding:6px 12px;font-size:13px;}
+  .audit-row{border-radius:16px;padding:12px 16px;background:rgba(255,255,255,0.55);border:1px solid rgba(255,255,255,0.6);display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+  .notif{border-radius:16px;padding:12px 16px;text-align:left;border:1px solid rgba(255,255,255,0.6);background:rgba(255,255,255,0.55);cursor:pointer;}
+  .notif.unread{background:rgba(240,194,138,0.18);}
+  .tab-h{font-size:15px;font-weight:800;color:var(--ink-strong);margin:0 0 16px;}
+  .alert{border-radius:16px;padding:12px 16px;font-size:13px;line-height:20px;background:rgba(95,169,140,0.16);color:#2E6B54;border:1px solid rgba(95,169,140,0.45);}
+</style>
+</head>
+<body>
+<main class="shell fade-up flex-col gap-5">
+
+  <!-- 管理员头部 -->
+  <section class="glass panel">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+      <span style="width:48px;height:48px;border-radius:16px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:rgba(122,174,192,0.2);color:#2F6274;font-size:24px;">🛡️</span>
+      <div style="flex:1;min-width:200px;">
+        <h1 class="ink" style="margin:0;font-size:22px;font-weight:800;">管理后台</h1>
+        <p class="sub" style="margin:8px 0 0;font-size:13px;">当前身份：张三 · 社区管理员（演示授予）。所有操作仅改变本地状态。</p>
+      </div>
+      <button class="btn btn-outline">切回普通用户</button>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px;">
+      <div class="stat-card"><p class="ink" style="margin:0;font-size:20px;font-weight:800;">3</p><p class="sub" style="margin:0;font-size:12px;">待审</p></div>
+      <div class="stat-card"><p class="ink" style="margin:0;font-size:20px;font-weight:800;">19</p><p class="sub" style="margin:0;font-size:12px;">已通过</p></div>
+      <div class="stat-card"><p class="ink" style="margin:0;font-size:20px;font-weight:800;">2</p><p class="sub" style="margin:0;font-size:12px;">已拒绝</p></div>
+      <div class="stat-card"><p class="ink" style="margin:0;font-size:20px;font-weight:800;">3</p><p class="sub" style="margin:0;font-size:12px;">已下架</p></div>
+    </div>
+  </section>
+
+  <!-- Tab 区块：审核队列 -->
+  <section class="glass panel">
+    <h2 class="tab-h">审核队列</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+      <button class="filter-pill active">待审 3</button>
+      <button class="filter-pill">已通过 19</button>
+      <button class="filter-pill">已拒绝 2</button>
+      <button class="filter-pill">已下架 3</button>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="row">
+        <div style="flex:1;min-width:240px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+            <p class="ink" style="margin:0;font-size:14px;font-weight:600;">用 AI 批量生成测试用例的经验</p>
+            <span class="tag muted">待审核</span><span class="tag cyan">✨ AI 提效</span><span class="tag muted">经验</span>
+          </div>
+          <p class="sub" style="margin:6px 0 0;font-size:12px;">科技部-张三 · 提交于 2026-06-18</p>
+          <p class="sub" style="margin:8px 0 0;font-size:13px;line-height:22px;">从需求文档直接产出用例骨架，人工只补边界场景，用例编写时间下降六成。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button class="btn btn-outline">查看</button>
+          <button class="btn btn-primary">✓ 通过</button>
+          <button class="btn btn-danger">✕ 拒绝</button>
+        </div>
+      </div>
+
+      <div class="row">
+        <div style="flex:1;min-width:240px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+            <p class="ink" style="margin:0;font-size:14px;font-weight:600;">客户信息处理红线说明</p>
+            <span class="tag muted">待审核</span><span class="tag cyan">🛡️ 安全合规</span><span class="tag muted">技能</span>
+          </div>
+          <p class="sub" style="margin:6px 0 0;font-size:12px;">风控部-李四 · 提交于 2026-06-19</p>
+          <p class="sub" style="margin:8px 0 0;font-size:13px;line-height:22px;">哪些字段绝对不能落地、不能截图、不能外发，用真实处罚案例讲清边界。</p>
+        </div>
+        <div style="display:flex;flex-wrap:gap:8px;">
+          <button class="btn btn-outline">查看</button>
+          <button class="btn btn-primary">✓ 通过</button>
+          <button class="btn btn-danger">✕ 拒绝</button>
+        </div>
+      </div>
+
+      <div class="row">
+        <div style="flex:1;min-width:240px;">
+          <div style="display:flex;flex-wrap:align-items:center;gap:8px;">
+            <p class="ink" style="margin:0;font-size:14px;font-weight:600;">会议室与打印机预定小工具</p>
+            <span class="tag muted">待审核</span><span class="tag gold">⚡ 效率工具</span><span class="tag muted">技能</span>
+          </div>
+          <p class="sub" style="margin:6px 0 0;font-size:12px;">客服中心-冯十二 · 提交于 2026-06-20</p>
+          <p class="sub" style="margin:8px 0 0;font-size:13px;line-height:22px;">把常用会议室的空闲时段拉成一张甘特图，不用一个个点进去看。</p>
+        </div>
+        <div style="display:flex;flex-wrap:gap:8px;">
+          <button class="btn btn-outline">查看</button>
+          <button class="btn btn-primary">✓ 通过</button>
+          <button class="btn btn-danger">✕ 拒绝</button>
+        </div>
+      </div>
+
+      <!-- 已下架示例：展示「恢复上架」按钮 -->
+      <div class="row">
+        <div style="flex:1;min-width:240px;">
+          <div style="display:flex;flex-wrap:align-items:center;gap:8px;">
+            <p class="ink" style="margin:0;font-size:14px;font-weight:600;">某第三方插件的破解安装教程</p>
+            <span class="tag danger">已下架</span><span class="tag gold">⚡ 效率工具</span><span class="tag muted">技能</span>
+          </div>
+          <p class="sub" style="margin:6px 0 0;font-size:12px;">实习生-赵六 · 提交于 2026-03-22</p>
+          <p class="sub" style="margin:8px 0 0;font-size:12px;color:#96382A;">处理说明：软件授权风险</p>
+        </div>
+        <div style="display:flex;flex-wrap:gap:8px;">
+          <button class="btn btn-outline">查看</button>
+          <button class="btn btn-outline">↺ 恢复上架</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tab 区块：敏感词库 -->
+  <section class="glass panel">
+    <h2 class="tab-h">敏感词库（7）</h2>
+    <div class="alert" style="margin-bottom:16px;">发布页会用这份词库做实时检测，命中即拦截提交。演示态下修改立即生效。</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <span class="chip-word">内部机密</span>
+      <span class="chip-word">绝密</span>
+      <span class="chip-word">客户身份证</span>
+      <span class="chip-word">外泄</span>
+      <span class="chip-word">破解</span>
+      <span class="chip-word">私自售卖</span>
+      <span class="chip-word">绕过审批</span>
+    </div>
+  </section>
+
+  <!-- Tab 区块：审计日志 -->
+  <section class="glass panel">
+    <h2 class="tab-h">审计日志（6）</h2>
+    <p class="sub" style="margin:0 0 16px;font-size:13px;">所有审核动作留痕，倒序展示，最新在最上面。</p>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="audit-row"><span class="tag danger">下架</span><span class="ink" style="flex:1;font-size:14px;">内部账号共享的临时方案</span><span class="sub" style="font-size:12px;">张三（管理员）</span><span class="sub" style="font-size:12px;">2026-06-19 16:40</span></div>
+      <div class="audit-row"><span class="tag danger">拒绝</span><span class="ink" style="flex:1;font-size:14px;">绕过审批流程的提效小技巧</span><span class="sub" style="font-size:12px;">张三（管理员）</span><span class="sub" style="font-size:12px;">2026-06-13 11:12</span></div>
+      <div class="audit-row"><span class="tag danger">拒绝</span><span class="ink" style="flex:1;font-size:14px;">用私人网盘共享项目文件的方法</span><span class="sub" style="font-size:12px;">张三（管理员）</span><span class="sub" style="font-size:12px;">2026-06-11 15:05</span></div>
+      <div class="audit-row"><span class="tag success">通过</span><span class="ink" style="flex:1;font-size:14px;">我做了三年风控模型的踩坑记录</span><span class="sub" style="font-size:12px;">张三（管理员）</span><span class="sub" style="font-size:12px;">2026-06-05 09:33</span></div>
+      <div class="audit-row"><span class="tag danger">下架</span><span class="ink" style="flex:1;font-size:14px;">内部数据导出小脚本（未脱敏版）</span><span class="sub" style="font-size:12px;">张三（管理员）</span><span class="sub" style="font-size:12px;">2026-04-02 14:28</span></div>
+      <div class="audit-row"><span class="tag danger">下架</span><span class="ink" style="flex:1;font-size:14px;">某第三方插件的破解安装教程</span><span class="sub" style="font-size:12px;">张三（管理员）</span><span class="sub" style="font-size:12px;">2026-03-22 10:07</span></div>
+    </div>
+  </section>
+
+  <!-- Tab 区块：通知 -->
+  <section class="glass panel">
+    <h2 class="tab-h">通知（2 条未读）</h2>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <button class="notif unread">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;"><span style="color:#3D6E7F;">🔔</span><span class="ink" style="font-size:14px;font-weight:600;">有 3 条内容等待审核</span><span class="tag gold">未读</span><span class="sub" style="font-size:11px;margin-left:auto;">2026-06-20 09:10</span></div>
+        <p class="sub" style="margin:8px 0 0;font-size:13px;line-height:22px;">待审队列已积压 3 条，请及时处理。</p>
+      </button>
+      <button class="notif unread">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;"><span style="color:#3D6E7F;">🔔</span><span class="ink" style="font-size:14px;font-weight:600;">下架处理已完成</span><span class="tag gold">未读</span><span class="sub" style="font-size:11px;margin-left:auto;">2026-06-19 16:41</span></div>
+        <p class="sub" style="margin:8px 0 0;font-size:13px;line-height:22px;">「内部账号共享的临时方案」已下架并通知作者。</p>
+      </button>
+      <button class="notif">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;"><span style="color:#3D6E7F;">🔔</span><span class="ink" style="font-size:14px;font-weight:600;">收到 1 条内容举报</span><span class="sub" style="font-size:11px;margin-left:auto;">2026-06-18 20:02</span></div>
+        <p class="sub" style="margin:8px 0 0;font-size:13px;line-height:22px;">有用户反馈某效率工具帖存在授权风险，请复核。</p>
+      </button>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

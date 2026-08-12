@@ -1,0 +1,86 @@
+TAB_URL: http://localhost:4173/
+ROOT_HTML_LEN= 27414
+BODY_TEXT= 享
+登录
+内部社区 · 演示原型
+Skill 内享
+
+把散落在各部门的工具、脚本与经验，沉淀成一处可检索、可复用、可评价的公共资产—— 让做过一遍的事，不用第二个人再踩一次坑。
+
+去发现好用的 Skill
+分享我的经验
+
+0 条
+
+沉淀内容
+
+8 类
+
+覆盖分类
+
+0
+
+累计阅读
+
+0 个
+
+参与部门
+
+按分类逛一逛
+
+点击分类直接进入发现页，已自动带上筛选条件
+
+全部内容
+效率工具
+0
+数据分析
+0
+自动化脚本
+0
+设计素材
+0
+文档模板
+0
+安全合规
+0
+AI 提效
+0
+新人指南
+0
+本周精选
+
+按阅读量与评分综合排出的高价值内容
+
+🏆
+
+本周精选还空着
+
+第一条通过审核的内容，就会出现在这里。
+
+最新沉淀
+
+来自各部门同事的持续分享
+
+查看更多
+🌊
+
+还没有内容沉淀
+
+把身边的好用工具或经验分享出来，让社区从第一条开始。
+
+去发布
+社区做什么，不做什么
+
+边界清晰，才好推广
+
+我
+=== LOGS (8) ===
+{"kind":"console.warning","text":"[repository] fetchAuditLog 回落 seed： permission denied for table audit_logs"}
+{"kind":"console.warning","text":"[repository] fetchSensitiveWords 回落 seed： permission denied for table sensitive_words"}
+{"kind":"log.error","text":"Failed to load resource: the server responded with a status of 401 ()","source":"network","url":"https://mnnbpquftzvosyvepixi.supabase.co/rest/v1/audit_log?select=*"}
+{"kind":"log.error","text":"Failed to load resource: the server responded with a status of 401 ()","source":"network","url":"https://mnnbpquftzvosyvepixi.supabase.co/rest/v1/sensitive_words?select=word"}
+{"kind":"log.error","text":"Failed to load resource: the server responded with a status of 401 ()","source":"network","url":"https://mnnbpquftzvosyvepixi.supabase.co/rest/v1/sensitive_words?select=word"}
+{"kind":"log.error","text":"Failed to load resource: the server responded with a status of 401 ()","source":"network","url":"https://mnnbpquftzvosyvepixi.supabase.co/rest/v1/audit_log?select=*"}
+{"kind":"console.warning","text":"[repository] fetchSensitiveWords 回落 seed： permission denied for table sensitive_words"}
+{"kind":"console.warning","text":"[repository] fetchAuditLog 回落 seed： permission denied for table audit_logs"}
+EXIT=0

@@ -1,0 +1,5 @@
+npm error code FETCH_ERROR
+npm error errno FETCH_ERROR
+npm error Invalid response body while trying to fetch https://registry.npmjs.org/@testing-library%2fjest-dom: [safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] {"count":10001,"threshold":50,"scope":"turn","targets":["D:\\workbuddy-tmp\\npm-cache-v24\\_cacache\\tmp\\f3cc1131"],"targetCount":1}
+npm error A complete log of this run can be found in: D:\workbuddy-tmp\npm-cache-v24\_logs\2026-08-11T09_13_01_613Z-debug-0.log
+EXIT=1

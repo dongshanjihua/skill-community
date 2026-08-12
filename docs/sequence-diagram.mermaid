@@ -1,0 +1,65 @@
+sequenceDiagram
+  autonumber
+  actor U as 用户
+
+  Note over U: 流程 A：通知点击直达帖子（REQ-V26-05）
+  participant Menu as NotificationMenu
+  participant Repo as repository
+  participant Router as react-router
+  U->>Menu: 点击某条通知
+  Menu->>Repo: markNotificationRead(id)
+  Repo-->>Menu: {ok}
+  Menu->>Menu: dispatch READ_NOTIFICATION(id)
+  alt 有 relatedPostId
+    Menu->>Router: navigate('/post/' + n.relatedPostId)
+    Menu->>Menu: handleClose() 关闭 Popover
+  else 无 relatedPostId
+    Menu->>Menu: 仅标已读，不导航
+  end
+
+  Note over U: 流程 B：撤回文件清理 partial failure（REQ-V26-07）
+  participant Profile as ProfilePage
+  U->>Profile: 点击「撤回」
+  Profile->>Repo: withdrawPost(postId) RPC
+  Repo-->>Profile: {ok}
+  Profile->>Repo: clearAcquireFile(postId)
+  alt clearAcquireFile 成功
+    Repo-->>Profile: {ok}
+    Profile->>Profile: dispatch WITHDRAW_POST
+    Profile->>Repo: removeUploadedFiles (best-effort)
+    Profile-->>U: toast「已撤回，Skill 文件已移除，内容留档」
+  else clearAcquireFile 失败
+    Repo-->>Profile: {ok:false, error}
+    Profile->>Profile: 不 dispatch WITHDRAW_POST
+    Profile-->>U: toast「撤回成功，但 Skill 文件清理失败，请联系管理员手动处理」
+  end
+
+  Note over U: 流程 C：审核 warn 不 dispatch（REQ-V26-08）
+  actor A as 管理员
+  participant Admin as AdminPage
+  A->>Admin: 点击「通过」
+  Admin->>Repo: moderatePost(id, 'approve', reason)
+  Repo-->>Admin: {ok:true, warn:'审计或通知写入失败'}
+  Admin->>Admin: 不 dispatch MODERATE
+  Admin-->>A: toast「审核已生效，但审计记录写入失败，请刷新页面后核对」
+  A->>A: 刷新页面
+  Note over A: HYDRATE 从真库拉回最新状态，帖子已是 normal
+
+  Note over U: 流程 D：下载链接 XSS 拦截（REQ-V26-02）
+  participant Detail as DetailPage
+  participant SafeUrl as safeUrl
+  U->>Detail: 点击「下载文件」
+  Detail->>SafeUrl: safeUrl(post.acquire.file.url)
+  alt URL 为 https://...
+    SafeUrl-->>Detail: 返回原 URL
+    Detail->>Detail: href=原URL，正常下载
+  else URL 为 javascript:...
+    SafeUrl-->>Detail: 返回 '#'
+    Detail->>Detail: href='#' + onClick toast「无法打开不安全的下载链接」
+  end
+
+  Note over U: 流程 E：setRole 角色切换（REQ-V26-01）
+  U->>Admin: 离线演示态点击「切换为管理员（演示）」
+  Admin->>Admin: setRole('admin')
+  Admin->>Admin: dispatch SET_ROLE → state.auth.role='admin'
+  Admin->>Admin: 页面刷新为管理后台视图，不崩溃

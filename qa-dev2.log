@@ -1,0 +1,16 @@
+
+> skill-community-demo@1.0.0 dev
+> vite --port 5199
+
+Re-optimizing dependencies because lockfile has changed
+[31merror when starting dev server:
+Error: [safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] {"count":165,"threshold":50,"scope":"turn","targets":["D:\\workbuddy-tmp\\skill-community-demo\\node_modules\\.vite\\deps"],"targetCount":1}
+    at checkBulkDeleteGuard (D:\新建文件夹 (2)\Crack\WorkBuddy\resources\app.asar.unpacked\cli\vendor\shim\genie-safe-delete.cjs:222:19)
+    at tryTrash (D:\新建文件夹 (2)\Crack\WorkBuddy\resources\app.asar.unpacked\cli\vendor\shim\genie-safe-delete.cjs:546:5)
+    at tryRm (D:\新建文件夹 (2)\Crack\WorkBuddy\resources\app.asar.unpacked\cli\vendor\shim\genie-safe-delete.cjs:722:5)
+    at Object.wrappedPromisesRm [as rm] (D:\新建文件夹 (2)\Crack\WorkBuddy\resources\app.asar.unpacked\cli\vendor\shim\genie-safe-delete.cjs:766:15)
+    at loadCachedDepOptimizationMetadata (file:///D:/workbuddy-tmp/skill-community-demo/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:50660:13)
+    at async createDepsOptimizer (file:///D:/workbuddy-tmp/skill-community-demo/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:50073:26)
+    at async initDepsOptimizer (file:///D:/workbuddy-tmp/skill-community-demo/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:50047:5)
+    at async file:///D:/workbuddy-tmp/skill-community-demo/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:63401:9
+    at async httpServer.listen (file:///D:/workbuddy-tmp/skill-community-demo/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:63414:9)[39m

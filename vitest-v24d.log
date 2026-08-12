@@ -1,0 +1,593 @@
+[2m17:35:48[22m [33m[1m[vite][22m[39m [33mwarning: `esbuild` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `oxc` instead.[39m
+[2m17:35:48[22m [33m[1m[vite][22m[39m [33mwarning: `optimizeDeps.esbuildOptions` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `optimizeDeps.rolldownOptions` instead.[39m
+[33mBoth esbuild and oxc options were set. oxc options will be used and esbuild options will be ignored.[39m The following esbuild options were set: `{ jsx: 'automatic', jsxImportSource: undefined }`
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.10 [39m[90mD:/workbuddy-tmp/skill-community-demo[39m
+
+[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/ 首页：品牌区 + 分类墙 + 侧栏 Top10
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at TopNav (D:/workbuddy-tmp/skill-community-demo/src/components/TopNav.jsx:60:52)
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at HomePage (D:/workbuddy-tmp/skill-community-demo/src/pages/HomePage.jsx:38:63)
+    at RenderedRoute (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:535:7)
+    at Routes (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1269:7)
+    at main
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at HomeSidebar (D:/workbuddy-tmp/skill-community-demo/src/components/HomeSidebar.jsx:98:52)
+    at aside
+    at div
+    at HomePage (D:/workbuddy-tmp/skill-community-demo/src/pages/HomePage.jsx:38:63)
+    at RenderedRoute (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:535:7)
+    at Routes (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1269:7)
+    at main
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at BottomNav (D:/workbuddy-tmp/skill-community-demo/src/components/BottomNav.jsx:42:55)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/discover 发现页：搜索区 + 分类筛选
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at TopNav (D:/workbuddy-tmp/skill-community-demo/src/components/TopNav.jsx:60:52)
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DiscoverPage (D:/workbuddy-tmp/skill-community-demo/src/pages/DiscoverPage.jsx:52:63)
+    at RenderedRoute (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:535:7)
+    at Routes (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1269:7)
+    at main
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at BottomNav (D:/workbuddy-tmp/skill-community-demo/src/components/BottomNav.jsx:42:55)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/login 登录页：欢迎语
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LoginPage (D:/workbuddy-tmp/skill-community-demo/src/pages/LoginPage.jsx:37:56)
+    at RenderedRoute (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:535:7)
+    at Routes (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1269:7)
+    at main
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/publish 发布页：3 步式顶栏 + 返回 + 发布主操作
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at TopNav (D:/workbuddy-tmp/skill-community-demo/src/components/TopNav.jsx:60:52)
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at BottomNav (D:/workbuddy-tmp/skill-community-demo/src/components/BottomNav.jsx:42:55)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[31mx[39m[33m[39m[32m·[39m[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/profile 个人主页：编辑资料入口 + 我的发布 tab
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at TopNav (D:/workbuddy-tmp/skill-community-demo/src/components/TopNav.jsx:60:52)
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at BottomNav (D:/workbuddy-tmp/skill-community-demo/src/components/BottomNav.jsx:42:55)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/admin 管理后台：管理员（注入 admin）可看到审核队列
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at TopNav (D:/workbuddy-tmp/skill-community-demo/src/components/TopNav.jsx:60:52)
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at BottomNav (D:/workbuddy-tmp/skill-community-demo/src/components/BottomNav.jsx:42:55)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/post/p01 详情页：加载期出骨架屏（SSR 不跑 effect），渲染链路不报错
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at TopNav (D:/workbuddy-tmp/skill-community-demo/src/components/TopNav.jsx:60:52)
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at DetailPage (D:/workbuddy-tmp/skill-community-demo/src/pages/DetailPage.jsx:79:102)
+    at RenderedRoute (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:535:7)
+    at Routes (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1269:7)
+    at main
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at BottomNav (D:/workbuddy-tmp/skill-community-demo/src/components/BottomNav.jsx:42:55)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m未知路径回落到首页，不白屏
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at TopNav (D:/workbuddy-tmp/skill-community-demo/src/components/TopNav.jsx:60:52)
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at Navigate (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1144:7)
+    at RenderedRoute (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:535:7)
+    at Routes (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1269:7)
+    at main
+    at div
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at BottomNav (D:/workbuddy-tmp/skill-community-demo/src/components/BottomNav.jsx:42:55)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MoreSheet (D:/workbuddy-tmp/skill-community-demo/src/components/MoreSheet.jsx:22:62)
+    at div
+    at AppLayout (D:/workbuddy-tmp/skill-community-demo/src/App.jsx:43:56)
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/login 登录页：欢迎语
+[31m[1mAssertionError[22m: expected '<div class="relative min-h-screen"><d…' to contain '后端尚未配置'[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 后端尚未配置[39m
+[31m+ <div class="relative min-h-screen"><div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true"><div class="breath absolute rounded-full" style="top:-20%;left:20%;width:720px;height:720px;background-image:radial-gradient(circle, rgba(94,199,217,0.32) 0%, rgba(94,199,217,0) 70%);animation-delay:0s"></div><div class="breath absolute rounded-full" style="top:52%;left:66%;width:520px;height:520px;background-image:radial-gradient(circle, rgba(240,194,138,0.26) 0%, rgba(240,194,138,0) 70%);animation-delay:1.8s"></div><div class="breath absolute rounded-full" style="top:70%;left:-16%;width:480px;height:480px;background-image:radial-gradient(circle, rgba(122,174,192,0.24) 0%, rgba(122,174,192,0) 70%);animation-delay:3.6s"></div></div><div class="relative z-10 mx-auto w-full max-w-shell px-3 pb-24 pt-3 sm:px-5 lg:pb-10 lg:pt-4"><main class="flex min-h-[82vh] items-center"><div class="fade-up mx-auto flex w-full max-w-3xl flex-col gap-5"><div class="glass p-6 sm:p-10" style="border-radius:32px"><div class="mx-auto max-w-md text-center"><span class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-m24 text-2xl font-bold text-white" style="background:linear-gradient(135deg,#7AAEC0 0%,#5EC7D9 100%)">享</span><span class="inline-flex items-center gap-1 rounded-full font-medium leading-5 text-xs px-2.5 py-[3px] " style="background:rgba(122,174,192,0.18);color:#2F6274;border:1px solid rgba(122,174,192,0.45)">真实账号登录</span><h1 class="ink mb-0 mt-4 text-2xl font-bold sm:text-3xl">欢迎来到 Skill 内享</h1><p class="sub mb-0 mt-3 text-sm leading-7">使用用户名与密码登录；还没有账号时可直接注册。</p><style data-emotion="css w3m4ce-MuiToggleButtonGroup-root">.css-w3m4ce-MuiToggleButtonGroup-root{display:-webkit-inline-box;display:-webkit-inline-flex;display:-ms-inline-flexbox;display:inline-flex;border-radius:16px;width:100%;margin-top:24px;}.css-w3m4ce-MuiToggleButtonGroup-root .MuiToggleButtonGroup-grouped.Mui-selected+.MuiToggleButtonGroup-grouped.Mui-selected{border-left:0;margin-left:0;}.css-w3m4ce-MuiToggleButtonGroup-root .MuiToggleButtonGroup-firstButton,.css-w3m4ce-MuiToggleButtonGroup-root .MuiToggleButtonGroup-middleButton{border-top-right-radius:0;border-bottom-right-radius:0;}.css-w3m4ce-MuiToggleButtonGroup-root .MuiToggleButtonGroup-lastButton,.css-w3m4ce-MuiToggleButtonGroup-root .MuiToggleButtonGroup-middleButton{margin-left:-1px;border-left:1px solid transparent;border-top-left-radius:0;border-bottom-left-radius:0;}.css-w3m4ce-MuiToggleButtonGroup-root .MuiToggleButtonGroup-lastButton.Mui-disabled,.css-w3m4ce-MuiToggleButtonGroup-root .MuiToggleButtonGroup-middleButton.Mui-disabled{border-left:1px solid transparent;}</style><div role="group" class="MuiToggleButtonGroup-root MuiToggleButtonGroup-fullWidth css-w3m4ce-MuiToggleButtonGroup-root"><style data-emotion="css zldkfm-MuiToggleButton-root">.css-zldkfm-MuiToggleButton-root{text-transform:none;font-weight:600;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-size:0.8125rem;line-height:1.75;border-radius:16px;padding:7px;border:1px solid rgba(122,174,192,0.28);color:rgba(0, 0, 0, 0.54);width:100%;}.css-zldkfm-MuiToggleButton-root.Mui-disabled{color:rgba(0, 0, 0, 0.26);border:1px solid rgba(0, 0, 0, 0.12);}.css-zldkfm-MuiToggleButton-root:hover{-webkit-text-decoration:none;text-decoration:none;background-color:rgba(31, 31, 31, 0.04);}@media (hover: none){.css-zldkfm-MuiToggleButton-root:hover{background-color:transparent;}}.css-zldkfm-MuiToggleButton-root.Mui-selected{color:#1F1F1F;background-color:rgba(31, 31, 31, 0.08);}.css-zldkfm-MuiToggleButton-root.Mui-selected:hover{background-color:rgba(31, 31, 31, 0.12);}@media (hover: none){.css-zldkfm-MuiToggleButton-root.Mui-selected:hover{background-color:rgba(31, 31, 31, 0.08);}}</style><style data-emotion="css ph8w8-MuiButtonBase-root-MuiToggleButton-root">.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root{display:-webkit-inline-box;display:-webkit-inline-flex;display:-ms-inline-flexbox;display:inline-flex;-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;-webkit-justify-content:center;justify-content:center;position:relative;box-sizing:border-box;-webkit-tap-highlight-color:transparent;background-color:transparent;outline:0;border:0;margin:0;border-radius:0;padding:0;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;vertical-align:middle;-moz-appearance:none;-webkit-appearance:none;-webkit-text-decoration:none;text-decoration:none;color:inherit;text-transform:none;font-weight:600;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-size:0.8125rem;line-height:1.75;border-radius:16px;padding:7px;border:1px solid rgba(122,174,192,0.28);color:rgba(0, 0, 0, 0.54);width:100%;}.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root::-moz-focus-inner{border-style:none;}.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root.Mui-disabled{pointer-events:none;cursor:default;}@media print{.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root{-webkit-print-color-adjust:exact;color-adjust:exact;}}.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root.Mui-disabled{color:rgba(0, 0, 0, 0.26);border:1px solid rgba(0, 0, 0, 0.12);}.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root:hover{-webkit-text-decoration:none;text-decoration:none;background-color:rgba(31, 31, 31, 0.04);}@media (hover: none){.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root:hover{background-color:transparent;}}.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root.Mui-selected{color:#1F1F1F;background-color:rgba(31, 31, 31, 0.08);}.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root.Mui-selected:hover{background-color:rgba(31, 31, 31, 0.12);}@media (hover: none){.css-ph8w8-MuiButtonBase-root-MuiToggleButton-root.Mui-selected:hover{background-color:rgba(31, 31, 31, 0.08);}}</style><button class="MuiButtonBase-root MuiToggleButtonGroup-grouped MuiToggleButtonGroup-groupedHorizontal MuiToggleButton-root Mui-selected MuiToggleButton-fullWidth MuiToggleButton-sizeSmall MuiToggleButton-standard MuiToggleButtonGroup-grouped MuiToggleButtonGroup-groupedHorizontal MuiToggleButtonGroup-firstButton css-ph8w8-MuiButtonBase-root-MuiToggleButton-root" tabindex="0" type="button" value="login" aria-pressed="true">登录</button><button class="MuiButtonBase-root MuiToggleButtonGroup-grouped MuiToggleButtonGroup-groupedHorizontal MuiToggleButton-root MuiToggleButton-fullWidth MuiToggleButton-sizeSmall MuiToggleButton-standard MuiToggleButtonGroup-grouped MuiToggleButtonGroup-groupedHorizontal MuiToggleButtonGroup-lastButton css-ph8w8-MuiButtonBase-root-MuiToggleButton-root" tabindex="0" type="button" value="register" aria-pressed="false">注册</button></div><form class="mt-4 flex flex-col gap-4 text-left"><style data-emotion="css 1u3bzj6-MuiFormControl-root-MuiTextField-root">.css-1u3bzj6-MuiFormControl-root-MuiTextField-root{display:-webkit-inline-box;display:-webkit-inline-flex;display:-ms-inline-flexbox;display:inline-flex;-webkit-flex-direction:column;-ms-flex-direction:column;flex-direction:column;position:relative;min-width:0;padding:0;margin:0;border:0;vertical-align:top;}</style><div class="MuiFormControl-root MuiTextField-root css-1u3bzj6-MuiFormControl-root-MuiTextField-root"><style data-emotion="css 1x92c1k-MuiInputLabel-root">.css-1x92c1k-MuiInputLabel-root{display:block;transform-origin:top left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 24px);position:absolute;left:0;top:0;-webkit-transform:translate(14px, 16px) scale(1);-moz-transform:translate(14px, 16px) scale(1);-ms-transform:translate(14px, 16px) scale(1);transform:translate(14px, 16px) scale(1);-webkit-transition:color 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,-webkit-transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,max-width 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;transition:color 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,max-width 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;z-index:1;pointer-events:none;}</style><style data-emotion="css 9aclqr-MuiFormLabel-root-MuiInputLabel-root">.css-9aclqr-MuiFormLabel-root-MuiInputLabel-root{color:#3D6E7F;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-weight:400;font-size:1rem;line-height:1.4375em;padding:0;position:relative;display:block;transform-origin:top left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 24px);position:absolute;left:0;top:0;-webkit-transform:translate(14px, 16px) scale(1);-moz-transform:translate(14px, 16px) scale(1);-ms-transform:translate(14px, 16px) scale(1);transform:translate(14px, 16px) scale(1);-webkit-transition:color 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,-webkit-transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,max-width 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;transition:color 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms,max-width 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;z-index:1;pointer-events:none;}.css-9aclqr-MuiFormLabel-root-MuiInputLabel-root.Mui-focused{color:#7AAEC0;}.css-9aclqr-MuiFormLabel-root-MuiInputLabel-root.Mui-disabled{color:rgba(0, 0, 0, 0.38);}.css-9aclqr-MuiFormLabel-root-MuiInputLabel-root.Mui-error{color:#D2705F;}</style><label class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-required MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeMedium MuiInputLabel-outlined css-9aclqr-MuiFormLabel-root-MuiInputLabel-root" data-shrink="false" for=":Rfcl:" id=":Rfcl:-label">用户名<style data-emotion="css 1lltbsg-MuiFormLabel-asterisk">.css-1lltbsg-MuiFormLabel-asterisk.Mui-error{color:#D2705F;}</style><span aria-hidden="true" class="MuiFormLabel-asterisk MuiInputLabel-asterisk css-1lltbsg-MuiFormLabel-asterisk"> <!-- -->*</span></label><style data-emotion="css-global 1prfaxn">@-webkit-keyframes mui-auto-fill{from{display:block;}}@keyframes mui-auto-fill{from{display:block;}}@-webkit-keyframes mui-auto-fill-cancel{from{display:block;}}@keyframes mui-auto-fill-cancel{from{display:block;}}</style><style data-emotion="css sdw4we-MuiInputBase-root-MuiOutlinedInput-root">.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root{font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-weight:400;font-size:1rem;line-height:1.4375em;color:#1F1F1F;box-sizing:border-box;position:relative;cursor:text;display:-webkit-inline-box;display:-webkit-inline-flex;display:-ms-inline-flexbox;display:inline-flex;-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;position:relative;border-radius:16px;border-radius:16px;background:rgba(255,255,255,0.66);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);}.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root.Mui-disabled{color:rgba(0, 0, 0, 0.38);cursor:default;}.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline{border-color:#1F1F1F;}@media (hover: none){.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline{border-color:rgba(0, 0, 0, 0.23);}}.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline{border-color:#7AAEC0;border-width:2px;}.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root.Mui-error .MuiOutlinedInput-notchedOutline{border-color:#D2705F;}.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root.Mui-disabled .MuiOutlinedInput-notchedOutline{border-color:rgba(0, 0, 0, 0.26);}.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root fieldset{border-color:rgba(122,174,192,0.34);}.css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root:hover fieldset{border-color:rgba(122,174,192,0.62);}</style><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root"><style data-emotion="css 24rejj-MuiInputBase-input-MuiOutlinedInput-input">.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input{font:inherit;letter-spacing:inherit;color:currentColor;padding:4px 0 5px;border:0;box-sizing:content-box;background:none;height:1.4375em;margin:0;-webkit-tap-highlight-color:transparent;display:block;min-width:0;width:100%;-webkit-animation-name:mui-auto-fill-cancel;animation-name:mui-auto-fill-cancel;-webkit-animation-duration:10ms;animation-duration:10ms;padding:16.5px 14px;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input::-webkit-input-placeholder{color:currentColor;opacity:0.42;-webkit-transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input::-moz-placeholder{color:currentColor;opacity:0.42;-webkit-transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:-ms-input-placeholder{color:currentColor;opacity:0.42;-webkit-transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input::-ms-input-placeholder{color:currentColor;opacity:0.42;-webkit-transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:focus{outline:0;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:invalid{box-shadow:none;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input::-webkit-search-decoration{-webkit-appearance:none;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input::-webkit-input-placeholder{opacity:0!important;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input::-moz-placeholder{opacity:0!important;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:-ms-input-placeholder{opacity:0!important;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input::-ms-input-placeholder{opacity:0!important;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:focus::-webkit-input-placeholder{opacity:0.42;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:focus::-moz-placeholder{opacity:0.42;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:focus:-ms-input-placeholder{opacity:0.42;}label[data-shrink=false]+.MuiInputBase-formControl .css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:focus::-ms-input-placeholder{opacity:0.42;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input.Mui-disabled{opacity:1;-webkit-text-fill-color:rgba(0, 0, 0, 0.38);}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:-webkit-autofill{-webkit-animation-duration:5000s;animation-duration:5000s;-webkit-animation-name:mui-auto-fill;animation-name:mui-auto-fill;}.css-24rejj-MuiInputBase-input-MuiOutlinedInput-input:-webkit-autofill{border-radius:inherit;}</style><input aria-invalid="false" aria-describedby=":Rfcl:-helper-text" autoComplete="username" id=":Rfcl:" required="" type="text" class="MuiInputBase-input MuiOutlinedInput-input css-24rejj-MuiInputBase-input-MuiOutlinedInput-input" value=""/><style data-emotion="css rki20w-MuiOutlinedInput-notchedOutline">.css-rki20w-MuiOutlinedInput-notchedOutline{border-color:rgba(0, 0, 0, 0.23);}</style><style data-emotion="css r01yff-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline">.css-r01yff-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline{text-align:left;position:absolute;bottom:0;right:0;top:-5px;left:0;margin:0;padding:0 8px;pointer-events:none;border-radius:inherit;border-style:solid;border-width:1px;overflow:hidden;min-width:0%;border-color:rgba(0, 0, 0, 0.23);}</style><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline css-r01yff-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline"><style data-emotion="css njhac4-MuiNotchedOutlined-root">.css-njhac4-MuiNotchedOutlined-root{float:unset;width:auto;overflow:hidden;display:block;padding:0;height:11px;font-size:0.75em;visibility:hidden;max-width:0.01px;-webkit-transition:max-width 50ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;transition:max-width 50ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;white-space:nowrap;}.css-njhac4-MuiNotchedOutlined-root>span{padding-left:5px;padding-right:5px;display:inline-block;opacity:0;visibility:visible;}</style><legend class="css-njhac4-MuiNotchedOutlined-root"><span>用户名<!-- --> <!-- -->*</span></legend></fieldset></div><style data-emotion="css 13is736-MuiFormHelperText-root">.css-13is736-MuiFormHelperText-root{color:#3D6E7F;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-weight:400;font-size:0.75rem;line-height:1.66;text-align:left;margin-top:3px;margin-right:14px;margin-bottom:0;margin-left:14px;}.css-13is736-MuiFormHelperText-root.Mui-disabled{color:rgba(0, 0, 0, 0.38);}.css-13is736-MuiFormHelperText-root.Mui-error{color:#D2705F;}</style><p class="MuiFormHelperText-root MuiFormHelperText-sizeMedium MuiFormHelperText-contained Mui-required css-13is736-MuiFormHelperText-root" id=":Rfcl:-helper-text">3-32 位字母、数字、下划线或短横线</p></div><div class="MuiFormControl-root MuiTextField-root css-1u3bzj6-MuiFormControl-root-MuiTextField-root"><label class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-required MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeMedium MuiInputLabel-outlined css-9aclqr-MuiFormLabel-root-MuiInputLabel-root" data-shrink="false" for=":Rncl:" id=":Rncl:-label">密码<span aria-hidden="true" class="MuiFormLabel-asterisk MuiInputLabel-asterisk css-1lltbsg-MuiFormLabel-asterisk"> <!-- -->*</span></label><style data-emotion="css-global 1prfaxn">@-webkit-keyframes mui-auto-fill{from{display:block;}}@keyframes mui-auto-fill{from{display:block;}}@-webkit-keyframes mui-auto-fill-cancel{from{display:block;}}@keyframes mui-auto-fill-cancel{from{display:block;}}</style><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-sdw4we-MuiInputBase-root-MuiOutlinedInput-root"><input aria-invalid="false" aria-describedby=":Rncl:-helper-text" autoComplete="current-password" id=":Rncl:" required="" type="password" class="MuiInputBase-input MuiOutlinedInput-input css-24rejj-MuiInputBase-input-MuiOutlinedInput-input" value=""/><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline css-r01yff-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline"><legend class="css-njhac4-MuiNotchedOutlined-root"><span>密码<!-- --> <!-- -->*</span></legend></fieldset></div><p class="MuiFormHelperText-root MuiFormHelperText-sizeMedium MuiFormHelperText-contained Mui-required css-13is736-MuiFormHelperText-root" id=":Rncl:-helper-text">请输入你的密码</p></div><style data-emotion="css 1jemo9n-MuiButton-root">.css-1jemo9n-MuiButton-root{text-transform:none;font-weight:600;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-size:0.9375rem;line-height:1.75;min-width:64px;padding:8px 22px;border-radius:16px;-webkit-transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;color:#FFFFFF;background-color:#7AAEC0;box-shadow:0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12);box-shadow:none;border-radius:999px;padding-left:18px;padding-right:18px;background:linear-gradient(135deg, #7AAEC0 0%, #5EC7D9 100%);color:#FFFFFF;box-shadow:0 8px 20px rgba(94,199,217,0.30);}.css-1jemo9n-MuiButton-root:hover{-webkit-text-decoration:none;text-decoration:none;background-color:#5F94A8;box-shadow:0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);}@media (hover: none){.css-1jemo9n-MuiButton-root:hover{background-color:#7AAEC0;}}.css-1jemo9n-MuiButton-root:active{box-shadow:0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12);}.css-1jemo9n-MuiButton-root.Mui-focusVisible{box-shadow:0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12);}.css-1jemo9n-MuiButton-root.Mui-disabled{color:rgba(0, 0, 0, 0.26);box-shadow:none;background-color:rgba(0, 0, 0, 0.12);}.css-1jemo9n-MuiButton-root:hover{box-shadow:none;}.css-1jemo9n-MuiButton-root.Mui-focusVisible{box-shadow:none;}.css-1jemo9n-MuiButton-root:active{box-shadow:none;}.css-1jemo9n-MuiButton-root.Mui-disabled{box-shadow:none;}.css-1jemo9n-MuiButton-root:hover{background:linear-gradient(135deg, #6BA1B4 0%, #4FB9CC 100%);}</style><style data-emotion="css 1w0ycxs-MuiButtonBase-root-MuiButton-root">.css-1w0ycxs-MuiButtonBase-root-MuiButton-root{display:-webkit-inline-box;display:-webkit-inline-flex;display:-ms-inline-flexbox;display:inline-flex;-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;-webkit-justify-content:center;justify-content:center;position:relative;box-sizing:border-box;-webkit-tap-highlight-color:transparent;background-color:transparent;outline:0;border:0;margin:0;border-radius:0;padding:0;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;vertical-align:middle;-moz-appearance:none;-webkit-appearance:none;-webkit-text-decoration:none;text-decoration:none;color:inherit;text-transform:none;font-weight:600;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-size:0.9375rem;line-height:1.75;min-width:64px;padding:8px 22px;border-radius:16px;-webkit-transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;color:#FFFFFF;background-color:#7AAEC0;box-shadow:0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12);box-shadow:none;border-radius:999px;padding-left:18px;padding-right:18px;background:linear-gradient(135deg, #7AAEC0 0%, #5EC7D9 100%);color:#FFFFFF;box-shadow:0 8px 20px rgba(94,199,217,0.30);}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root::-moz-focus-inner{border-style:none;}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root.Mui-disabled{pointer-events:none;cursor:default;}@media print{.css-1w0ycxs-MuiButtonBase-root-MuiButton-root{-webkit-print-color-adjust:exact;color-adjust:exact;}}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root:hover{-webkit-text-decoration:none;text-decoration:none;background-color:#5F94A8;box-shadow:0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);}@media (hover: none){.css-1w0ycxs-MuiButtonBase-root-MuiButton-root:hover{background-color:#7AAEC0;}}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root:active{box-shadow:0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12);}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root.Mui-focusVisible{box-shadow:0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12);}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root.Mui-disabled{color:rgba(0, 0, 0, 0.26);box-shadow:none;background-color:rgba(0, 0, 0, 0.12);}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root:hover{box-shadow:none;}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root.Mui-focusVisible{box-shadow:none;}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root:active{box-shadow:none;}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root.Mui-disabled{box-shadow:none;}.css-1w0ycxs-MuiButtonBase-root-MuiButton-root:hover{background:linear-gradient(135deg, #6BA1B4 0%, #4FB9CC 100%);}</style><button class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-disableElevation MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-disableElevation css-1w0ycxs-MuiButtonBase-root-MuiButton-root" tabindex="0" type="submit"><style data-emotion="css vpap0f-MuiButton-startIcon">.css-vpap0f-MuiButton-startIcon{display:inherit;margin-right:8px;margin-left:-4px;}.css-vpap0f-MuiButton-startIcon>*:nth-of-type(1){font-size:22px;}</style><span class="MuiButton-icon MuiButton-startIcon MuiButton-iconSizeLarge css-vpap0f-MuiButton-startIcon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5h4a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-4"></path><path d="M10 16.5 14.5 12 10 7.5"></path><path d="M14.5 12H4"></path></svg></span>登录</button><style data-emotion="css 4nopv8-MuiButton-root">.css-4nopv8-MuiButton-root{text-transform:none;font-weight:600;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-size:0.875rem;line-height:1.75;min-width:64px;padding:6px 8px;border-radius:16px;-webkit-transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;color:#7AAEC0;box-shadow:none;border-radius:999px;padding-left:18px;padding-right:18px;color:#3D6E7F;}.css-4nopv8-MuiButton-root:hover{-webkit-text-decoration:none;text-decoration:none;background-color:rgba(122, 174, 192, 0.04);}@media (hover: none){.css-4nopv8-MuiButton-root:hover{background-color:transparent;}}.css-4nopv8-MuiButton-root.Mui-disabled{color:rgba(0, 0, 0, 0.26);}.css-4nopv8-MuiButton-root:hover{box-shadow:none;}.css-4nopv8-MuiButton-root.Mui-focusVisible{box-shadow:none;}.css-4nopv8-MuiButton-root:active{box-shadow:none;}.css-4nopv8-MuiButton-root.Mui-disabled{box-shadow:none;}</style><style data-emotion="css 2ymrxe-MuiButtonBase-root-MuiButton-root">.css-2ymrxe-MuiButtonBase-root-MuiButton-root{display:-webkit-inline-box;display:-webkit-inline-flex;display:-ms-inline-flexbox;display:inline-flex;-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;-webkit-justify-content:center;justify-content:center;position:relative;box-sizing:border-box;-webkit-tap-highlight-color:transparent;background-color:transparent;outline:0;border:0;margin:0;border-radius:0;padding:0;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;vertical-align:middle;-moz-appearance:none;-webkit-appearance:none;-webkit-text-decoration:none;text-decoration:none;color:inherit;text-transform:none;font-weight:600;font-family:Sarasa Gothic SC,Sarasa Gothic,PingFang SC,Microsoft YaHei,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif;font-size:0.875rem;line-height:1.75;min-width:64px;padding:6px 8px;border-radius:16px;-webkit-transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;color:#7AAEC0;box-shadow:none;border-radius:999px;padding-left:18px;padding-right:18px;color:#3D6E7F;}.css-2ymrxe-MuiButtonBase-root-MuiButton-root::-moz-focus-inner{border-style:none;}.css-2ymrxe-MuiButtonBase-root-MuiButton-root.Mui-disabled{pointer-events:none;cursor:default;}@media print{.css-2ymrxe-MuiButtonBase-root-MuiButton-root{-webkit-print-color-adjust:exact;color-adjust:exact;}}.css-2ymrxe-MuiButtonBase-root-MuiButton-root:hover{-webkit-text-decoration:none;text-decoration:none;background-color:rgba(122, 174, 192, 0.04);}@media (hover: none){.css-2ymrxe-MuiButtonBase-root-MuiButton-root:hover{background-color:transparent;}}.css-2ymrxe-MuiButtonBase-root-MuiButton-root.Mui-disabled{color:rgba(0, 0, 0, 0.26);}.css-2ymrxe-MuiButtonBase-root-MuiButton-root:hover{box-shadow:none;}.css-2ymrxe-MuiButtonBase-root-MuiButton-root.Mui-focusVisible{box-shadow:none;}.css-2ymrxe-MuiButtonBase-root-MuiButton-root:active{box-shadow:none;}.css-2ymrxe-MuiButtonBase-root-MuiButton-root.Mui-disabled{box-shadow:none;}</style><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorPrimary MuiButton-disableElevation css-2ymrxe-MuiButtonBase-root-MuiButton-root" tabindex="0" type="button">先逛逛公开内容</button></form></div></div><div class="glass flex items-start gap-3 p-6" style="border-radius:24px"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-m12" style="background:rgba(122,174,192,0.18);color:#2F6274"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 20c1.4-3.5 4.2-5.2 7.5-5.2S18.1 16.5 19.5 20"></path></svg></span><div><p class="ink m-0 text-sm font-semibold">账号说明</p><p class="sub m-0 mt-2 text-[13px] leading-6">社区内容公开浏览；发布、收藏、评价与个人中心需要登录。管理员权限由数据库 profiles.role 决定，不能在前端自行切换。</p></div></div></div></main></div><style data-emotion="css 1h8td7x-MuiDialog-root">@media print{.css-1h8td7x-MuiDialog-root{position:absolute!important;}}</style></div>[39m
+
+[36m [2m❯[22m src/pages/pages.smoke.test.jsx:[2m81:18[22m[39m
+    [90m 79|[39m     [35mconst[39m html [33m=[39m [34mrenderAt[39m([32m'/login'[39m)[33m;[39m
+    [90m 80|[39m     [34mexpect[39m(html)[33m.[39m[34mtoContain[39m([32m'欢迎来到 Skill 内享'[39m)[33m;[39m
+    [90m 81|[39m     [34mexpect[39m(html)[33m.[39m[34mtoContain[39m([32m'后端尚未配置'[39m)[33m;[39m
+    [90m   |[39m                  [31m^[39m
+    [90m 82|[39m   })[33m;[39m
+    [90m 83|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m4 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m105 passed[39m[22m[90m (106)[39m
+[2m   Start at [22m 17:35:48
+[2m   Duration [22m 7.08s[2m (transform 1.01s, setup 133ms, import 2.59s, tests 221ms, environment 1ms)[22m
+

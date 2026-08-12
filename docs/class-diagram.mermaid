@@ -1,0 +1,129 @@
+classDiagram
+  class safeUrl {
+    +safeUrl(url) string
+  }
+  class friendlyError {
+    +friendlyMessage(error) string
+  }
+
+  class Footer {
+    +HOME_SAFETY_NOTE
+    +open boolean
+    +handleOpen() void
+    +handleClose() void
+  }
+
+  class AppContext {
+    +state State
+    +authUser User
+    +isSupabaseConfigured boolean
+    +toggleFavorite(postId) Promise~boolean~
+    +ratePost(postId, value) Promise~boolean~
+    +addComment(postId, title, content, rating) Promise~boolean~
+    +openPost(postId) void
+    +setRole(role) void
+    +showToast(message, severity) void
+  }
+
+  class reducer {
+    +initialState State
+    +SET_ROLE case
+    +HYDRATE case
+    +MODERATE case
+  }
+
+  class State {
+    +hydrated boolean
+    +auth ~isLoggedIn, role~
+    +posts Post[]
+    +notifications Notification[]
+  }
+
+  class Notification {
+    +id string
+    +at string
+    +type string
+    +title string
+    +desc string
+    +unread boolean
+    +relatedPostId string|null
+  }
+
+  class Post {
+    +id string
+    +type string
+    +title string
+    +category string
+    +author ~name, dept~
+    +summary string
+    +points string[]
+    +tags string[]
+    +status string
+    +acquire ~link, zip, file?~
+  }
+
+  class PublishPage {
+    +STEPS 2步
+    +form FormState
+    +handleSubmit() Promise
+  }
+
+  class ProfilePage {
+    +postFilter string
+    +filteredPosts Post[]
+    +statusCounts Object
+    +handleWithdraw() Promise
+  }
+
+  class NotificationMenu {
+    +handleMarkRead(id) Promise
+    +navigate to /post/:id
+  }
+
+  class AdminPage {
+    +handleModerate(post, action, reason) Promise
+    +handleDelete() Promise
+    +notificationNavigation
+    +setRole usage
+  }
+
+  class DetailPage {
+    +safeUrl() usage
+    +download button XSS fix
+  }
+
+  class HomeSidebar {
+    +moreOpen boolean
+    +remove safety notice card
+  }
+
+  class TopNav {
+    +Logo aria-label
+  }
+
+  class BottomNav {
+    +tab aria-labels
+  }
+
+  class PostCard {
+    +summary font 15px
+  }
+
+  class HomePage {
+    +featured desc
+    +latest desc
+  }
+
+  class DiscoverPage {
+    +search placeholder
+  }
+
+  AppContext --> reducer : useReducer
+  AppContext --> friendlyError : friendlyMessage
+  DetailPage --> safeUrl : href 过滤
+  NotificationMenu --> repository : markRead
+  AdminPage --> repository : moderatePost
+  ProfilePage --> repository : withdrawPost/clearAcquireFile
+  Footer ..> HOME_SAFETY_NOTE : constants
+  App ..> Footer : 全局渲染
+  Notification --> repository : fetchNotifications 映射

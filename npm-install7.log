@@ -1,0 +1,62 @@
+npm verbose cli C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node.exe C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\bin\npm-cli.js
+npm info using npm@10.9.7
+npm info using node@v22.22.2
+npm verbose title npm install
+npm verbose argv "install" "--no-audit" "--no-fund" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\Administrator\AppData\Local\npm-cache\_logs\2026-08-11T09_04_24_923Z-
+npm verbose logfile C:\Users\Administrator\AppData\Local\npm-cache\_logs\2026-08-11T09_04_24_923Z-debug-0.log
+npm verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+npm http fetch GET 200 https://registry.npmjs.org/react-router-dom 90382ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@testing-library%2fjest-dom 89676ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@testing-library%2freact 90112ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/jsdom 89678ms (cache miss)
+npm verbose type system
+npm verbose stack FetchError: Invalid response body while trying to fetch https://registry.npmjs.org/@testing-library%2fjest-dom: EPERM: operation not permitted, open 'C:\Users\Administrator\AppData\Local\npm-cache\_cacache\index-v5\a7\05\f5ef804eade4ff4afff15a4c8043a50fe92aed1ae08c20ec15517621a9b6'
+npm verbose stack     at C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\minipass-fetch\lib\body.js:170:15
+npm verbose stack     at async Response.json (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\minipass-fetch\lib\body.js:75:17)
+npm verbose stack     at async RegistryFetcher.packument (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\pacote\lib\registry.js:98:25)
+npm verbose stack     at async RegistryFetcher.manifest (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+npm verbose stack     at async #fetchManifest (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1202:20)
+npm verbose stack     at async #nodeFromEdge (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1040:19)
+npm verbose stack     at async #buildDepStep (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:904:11)
+npm verbose stack     at async Arborist.buildIdealTree (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:181:7)
+npm verbose stack     at async Promise.all (index 1)
+npm verbose stack     at async Arborist.reify (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:133:5)
+npm error code EPERM
+npm error syscall open
+npm error path C:\Users\Administrator\AppData\Local\npm-cache\_cacache\index-v5\a7\05\f5ef804eade4ff4afff15a4c8043a50fe92aed1ae08c20ec15517621a9b6
+npm error errno EPERM
+npm error FetchError: Invalid response body while trying to fetch https://registry.npmjs.org/@testing-library%2fjest-dom: EPERM: operation not permitted, open 'C:\Users\Administrator\AppData\Local\npm-cache\_cacache\index-v5\a7\05\f5ef804eade4ff4afff15a4c8043a50fe92aed1ae08c20ec15517621a9b6'
+npm error     at C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\minipass-fetch\lib\body.js:170:15
+npm error     at async Response.json (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\minipass-fetch\lib\body.js:75:17)
+npm error     at async RegistryFetcher.packument (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\pacote\lib\registry.js:98:25)
+npm error     at async RegistryFetcher.manifest (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+npm error     at async #fetchManifest (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1202:20)
+npm error     at async #nodeFromEdge (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1040:19)
+npm error     at async #buildDepStep (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:904:11)
+npm error     at async Arborist.buildIdealTree (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:181:7)
+npm error     at async Promise.all (index 1)
+npm error     at async Arborist.reify (C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:133:5) {
+npm error   code: 'EPERM',
+npm error   errno: 'EPERM',
+npm error   syscall: 'open',
+npm error   path: 'C:\\Users\\Administrator\\AppData\\Local\\npm-cache\\_cacache\\index-v5\\a7\\05\\f5ef804eade4ff4afff15a4c8043a50fe92aed1ae08c20ec15517621a9b6',
+npm error   type: 'system',
+npm error   requiredBy: '.'
+npm error }
+npm error
+npm error The operation was rejected by your operating system.
+npm error It's possible that the file was already in use (by a text editor or antivirus),
+npm error or that you lack permissions to access it.
+npm error
+npm error If you believe this might be a permissions issue, please double-check the
+npm error permissions of the file and its containing directories, or try running
+npm error the command again as root/Administrator.
+npm verbose cwd D:\workbuddy-tmp\skill-community-demo
+npm verbose os Windows_NT 10.0.26200
+npm verbose node v22.22.2
+npm verbose npm  v10.9.7
+npm verbose exit 1
+npm verbose code 1
+npm error A complete log of this run can be found in: C:\Users\Administrator\AppData\Local\npm-cache\_logs\2026-08-11T09_04_24_923Z-debug-0.log
+EXIT=1

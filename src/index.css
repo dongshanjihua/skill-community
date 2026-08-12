@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- 最小化 reset（替代 Tailwind preflight，避免与 MUI 冲突） ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #e3f4f8;
+  color: #1f1f1f;
+  font-family: 'Sarasa Gothic SC', 'Sarasa Gothic', 'PingFang SC', 'Microsoft YaHei',
+    'Hiragino Sans GB', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- MoodOS 玻璃质感 ---------- */
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+  }
+
+  .glass-thin {
+    background: rgba(255, 255, 255, 0.56);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    box-shadow: 0 6px 18px rgba(31, 31, 31, 0.08);
+  }
+
+  .glass-deep {
+    background: rgba(255, 255, 255, 0.84);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 16px 40px rgba(31, 31, 31, 0.16);
+  }
+
+  .glass-hover {
+    transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease;
+  }
+
+  .glass-hover:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.86);
+    box-shadow: 0 16px 40px rgba(31, 31, 31, 0.16);
+  }
+
+  .ink {
+    color: #1f1f1f;
+  }
+
+  .sub {
+    color: #3d6e7f;
+  }
+}
+
+/* ---------- v2.5 REQ-V25-08：不支持 backdrop-filter 时玻璃实底兜底 ----------
+ * 圆角/边框/阴影保留；支持 blur 的浏览器视觉不变。 */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background: rgba(255, 255, 255, 0.96);
+  }
+
+  .glass-thin {
+    background: rgba(255, 255, 255, 0.96);
+  }
+
+  .glass-deep {
+    background: rgba(255, 255, 255, 0.97);
+  }
+}
+
+/* ---------- 滚动条 ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(122, 174, 192, 0.45);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---------- 动效 ---------- */
+@keyframes mood-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: mood-fade-up 320ms ease both;
+}
+
+@keyframes mood-breath {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+.breath {
+  animation: mood-breath 9s ease-in-out infinite;
+}

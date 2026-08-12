@@ -1,0 +1,12 @@
+  TCP    0.0.0.0:4173           0.0.0.0:0              LISTENING       9324
+  TCP    127.0.0.1:9223         0.0.0.0:0              LISTENING       23548
+  TCP    [::]:4173              [::]:0                 LISTENING       9324
+  TCP    [::1]:4173             [::]:0                 LISTENING       16020
+  TCP    [::1]:9223             [::]:0                 LISTENING       14172
+---EDGE---
+msedgewebview2.exe           14772 Console                    1     44,724 K
+msedgewebview2.exe           14900 Console                    1      7,608 K
+msedgewebview2.exe           14576 Console                    1     23,912 K
+msedgewebview2.exe           14100 Console                    1     14,200 K
+msedgewebview2.exe           14956 Console                    1      9,344 K
+---DONE---

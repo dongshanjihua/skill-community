@@ -1,0 +1,8 @@
+npm error [safe-delete] 操作失败: ERROR D:\workbuddy-tmp\skill-community-demo\node_modules\lightningcss-darwin-arm64: Error during a `trash` operation: Unknown { description: "Some operations were aborted" }
+npm notice
+npm notice New major version of npm available! 10.9.7 -> 12.0.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2
+npm notice To update run: npm install -g npm@12.0.2
+npm notice
+npm error A complete log of this run can be found in: D:\workbuddy-tmp\npm-cache-v24\_logs\2026-08-11T09_10_53_263Z-debug-0.log
+EXIT=1

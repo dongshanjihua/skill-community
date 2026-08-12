@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>技能内享 · 发现页（源码供美化）</title>
+<style>
+  /* ============ MoodOS 设计语言：配色与玻璃质感 ============ */
+  :root{
+    --mist:#E3F4F8;            /* 雾蓝背景 */
+    --glass:rgba(255,255,255,0.72);
+    --glass-thin:rgba(255,255,255,0.56);
+    --glass-deep:rgba(255,255,255,0.84);
+    --cyan:#7AAEC0;            /* 强调青 */
+    --cyan-deep:#2F6274;
+    --ink:#3D6E7F;             /* 次级文字 */
+    --ink-strong:#1f1f1f;      /* 主文字 */
+    --gold:#F0C28A;            /* 暖金 */
+    --gold-deep:#B08337;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    margin:0;
+    background-color:var(--mist);
+    color:var(--ink-strong);
+    font-family:'Sarasa Gothic SC','Sarasa Gothic','PingFang SC','Microsoft YaHei','Hiragino Sans GB',system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* 背景呼吸光（径向渐变模拟） */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(60% 50% at 18% 12%, rgba(122,174,192,0.28), transparent 60%),
+      radial-gradient(55% 45% at 88% 22%, rgba(240,194,138,0.20), transparent 60%),
+      radial-gradient(50% 50% at 70% 92%, rgba(122,174,192,0.18), transparent 60%);
+  }
+  .shell{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:20px 16px 96px;}
+
+  /* 玻璃卡 */
+  .glass{background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.6);box-shadow:0 10px 28px rgba(0,0,0,0.12);}
+  .glass-thin{background:var(--glass-thin);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border:1px solid rgba(255,255,255,0.55);box-shadow:0 6px 18px rgba(31,31,31,0.08);}
+  .glass-deep{background:var(--glass-deep);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+    border:1px solid rgba(255,255,255,0.7);box-shadow:0 16px 40px rgba(31,31,31,0.16);}
+  .ink{color:var(--ink-strong);}
+  .sub{color:var(--ink);}
+
+  /* ============ 顶栏 ============ */
+  .topbar{position:sticky;top:0;z-index:30;background-color:var(--mist);padding:12px 12px 0;}
+  .topbar-inner{background-color:var(--glass-deep);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+    border:1px solid rgba(255,255,255,0.7);box-shadow:0 16px 40px rgba(31,31,31,0.16);
+    max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:12px;border-radius:24px;padding:10px 20px;}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--cyan-deep);}
+  .brand .logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#7AAEC0,#5EC7D9);
+    display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;}
+  .nav{display:none;gap:6px;margin-left:8px;}
+  .nav a{text-decoration:none;color:var(--ink);font-size:14px;padding:7px 14px;border-radius:999px;transition:.2s;}
+  .nav a:hover{background:var(--glass-thin);}
+  .nav a.active{background:rgba(122,174,192,0.26);color:var(--cyan-deep);font-weight:700;}
+  .spacer{flex:1;}
+  .btn-login{border:0;background:linear-gradient(135deg,#7AAEC0,#5EC7D9);color:#fff;font-weight:700;
+    font-size:13px;padding:8px 16px;border-radius:999px;cursor:pointer;}
+  @media(min-width:768px){.nav{display:flex;}}
+
+  /* ============ 发现页主体 ============ */
+  .fade-up{animation:mood-fade-up 320ms ease both;}
+  @keyframes mood-fade-up{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+
+  .panel{border-radius:28px;padding:20px 22px;}
+  @media(min-width:640px){.panel{padding:24px 28px;}}
+  .page-title{margin:0;font-size:20px;font-weight:800;}
+  @media(min-width:640px){.page-title{font-size:24px;}}
+  .page-desc{margin:8px 0 20px;font-size:14px;line-height:24px;}
+
+  /* 搜索框 */
+  .search{display:flex;align-items:center;gap:10px;background:var(--glass-thin);border:1px solid rgba(255,255,255,0.55);
+    border-radius:999px;padding:4px 14px;box-shadow:0 6px 18px rgba(31,31,31,0.08);}
+  .search .ico{color:var(--cyan-deep);display:flex;font-size:18px;}
+  .search input{flex:1;border:0;outline:0;background:transparent;font-size:15px;color:var(--ink-strong);padding:12px 0;font-family:inherit;}
+  .search input::placeholder{color:#8aa6b0;}
+  .search .clear{border:0;background:transparent;color:var(--cyan-deep);cursor:pointer;font-size:16px;padding:4px;}
+
+  /* 分类 chips */
+  .chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px;}
+  .chips .label{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--ink);margin-right:4px;}
+  .chip{border:0;cursor:pointer;border-radius:999px;padding:7px 14px;font-size:13px;
+    background:var(--glass-thin);color:var(--ink);font-weight:500;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,0.6);transition:.2s;}
+  .chip:hover{background:rgba(255,255,255,0.7);}
+  .chip.active{background:rgba(122,174,192,0.26);color:var(--cyan-deep);font-weight:700;
+    box-shadow:inset 0 0 0 1px rgba(122,174,192,0.55);}
+
+  /* 排序 + 计数 */
+  .toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;}
+  .toggle{display:inline-flex;background:var(--glass-thin);border-radius:999px;padding:3px;}
+  .toggle button{border:0;background:transparent;color:var(--ink);font-size:13px;padding:7px 16px;border-radius:999px;cursor:pointer;font-family:inherit;}
+  .toggle button.active{background:rgba(122,174,192,0.28);color:var(--cyan-deep);font-weight:700;}
+  .count{font-size:14px;color:var(--ink);}
+  .count strong{color:var(--ink-strong);}
+
+  /* 卡片网格 */
+  .grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:24px;}
+  @media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr);}}
+  .card{border-radius:24px;padding:20px;display:flex;flex-direction:column;height:100%;cursor:pointer;
+    transition:transform .22s ease,box-shadow .22s ease,background .22s ease;}
+  .card:hover{transform:translateY(-3px);background:rgba(255,255,255,0.86);box-shadow:0 16px 40px rgba(31,31,31,0.16);}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;}
+  .tag{display:inline-flex;align-items:center;gap:4px;border-radius:999px;font-weight:500;font-size:11px;padding:2px 8px;line-height:18px;}
+  .tag.cyan{background:rgba(122,174,192,0.18);color:#2F6274;border:1px solid rgba(122,174,192,0.45);}
+  .tag.gold{background:rgba(240,194,138,0.24);color:#8A5F22;border:1px solid rgba(240,194,138,0.55);}
+  .tag.muted{background:rgba(61,110,127,0.12);color:#3D6E7F;border:1px solid rgba(61,110,127,0.28);}
+  .tag.danger{background:rgba(210,112,95,0.16);color:#96382A;border:1px solid rgba(210,112,95,0.42);}
+  .card h3{margin:0;font-size:16px;font-weight:800;line-height:24px;}
+  .card p.sum{margin:8px 0 0;font-size:14px;line-height:24px;color:var(--ink);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .author{display:flex;align-items:center;gap:10px;margin-top:16px;}
+  .avatar{width:32px;height:32px;border-radius:999px;color:#fff;font-size:12px;font-weight:700;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#7AAEC0,#5EC7D9);}
+  .author .name{margin:0;font-size:13px;font-weight:600;color:var(--ink-strong);}
+  .author .meta{margin:0;font-size:11px;color:var(--ink);}
+  .stats{display:flex;align-items:center;gap:16px;margin-top:16px;padding-top:12px;border-top:1px solid rgba(122,174,192,0.24);
+    font-size:12px;color:var(--ink);}
+  .stats .s{display:flex;align-items:center;gap:4px;}
+  .stats .rating{color:var(--gold-deep);}
+
+  /* ============ 移动端底栏 ============ */
+  .bottombar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:space-around;
+    background-color:var(--glass-deep);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+    border-top:1px solid rgba(255,255,255,0.6);padding:8px 0 calc(8px + env(safe-area-inset-bottom));}
+  .bottombar a{text-decoration:none;color:var(--ink);font-size:11px;display:flex;flex-direction:column;align-items:center;gap:3px;}
+  .bottombar a.active{color:var(--cyan-deep);font-weight:700;}
+  .bottombar .bi{font-size:18px;}
+  @media(min-width:768px){.bottombar{display:none;}}
+</style>
+</head>
+<body>
+
+  <!-- ===== 顶栏（与首页同源） ===== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="logo">技</span> 技能内享</div>
+      <nav class="nav">
+        <a href="#">首页</a>
+        <a href="#" class="active">发现</a>
+        <a href="#">发布</a>
+        <a href="#">我的</a>
+        <a href="#">后台</a>
+      </nav>
+      <span class="spacer"></span>
+      <button class="btn-login">登录</button>
+    </div>
+  </header>
+
+  <main class="shell fade-up">
+    <!-- ===== 发现页：搜索 + 筛选面板 ===== -->
+    <section class="glass panel">
+      <h1 class="page-title ink">发现 · 找到能直接用的东西</h1>
+      <p class="page-desc sub">支持标题、摘要、标签、作者、部门全字段实时匹配，输入即筛。</p>
+
+      <!-- 搜索框 -->
+      <div class="search">
+        <span class="ico">🔍</span>
+        <input type="text" placeholder="试试搜「周报」「脱敏」「Prompt」「Excel」" value="" />
+        <button class="clear" title="清空">✕</button>
+      </div>
+
+      <!-- 分类筛选 -->
+      <div class="chips">
+        <span class="label">⚙️ 分类</span>
+        <button class="chip active">全部</button>
+        <button class="chip">⚡ 效率工具</button>
+        <button class="chip">📊 数据分析</button>
+        <button class="chip">🤖 自动化脚本</button>
+        <button class="chip">🎨 设计素材</button>
+        <button class="chip">📄 文档模板</button>
+        <button class="chip">🛡️ 安全合规</button>
+        <button class="chip">✨ AI 提效</button>
+        <button class="chip">🌱 新人指南</button>
+      </div>
+
+      <!-- 排序 + 结果计数 -->
+      <div class="toolbar">
+        <div class="toggle">
+          <button class="active">热门</button>
+          <button>最新</button>
+          <button>评分</button>
+        </div>
+        <span class="count">共 <strong>6</strong> 条结果</span>
+      </div>
+    </section>
+
+    <!-- ===== 帖子卡片网格（默认热门排序） ===== -->
+    <section class="grid">
+
+      <!-- 卡片 1 -->
+      <article class="glass card">
+        <div class="tags">
+          <span class="tag cyan">✨ AI 提效</span>
+          <span class="tag muted">技能</span>
+          <span class="tag gold">🔥 热门</span>
+        </div>
+        <h3>Prompt 模板库：写周报、写方案、写复盘</h3>
+        <p class="sum">沉淀了 38 条经过实战打磨的提示词模板，每条都标了适用场景和失败案例。</p>
+        <div class="author">
+          <div class="avatar">张</div>
+          <div>
+            <p class="name">张三</p>
+            <p class="meta">科技部 · 06-02</p>
+          </div>
+        </div>
+        <div class="stats">
+          <span class="s">👁 6.9k</span>
+          <span class="s">🔖 902</span>
+          <span class="s rating">⭐ 4.7 (271)</span>
+          <span class="s">💬 0</span>
+        </div>
+      </article>
+
+      <!-- 卡片 2 -->
+      <article class="glass card">
+        <div class="tags">
+          <span class="tag cyan">📊 数据分析</span>
+          <span class="tag muted">技能</span>
+          <span class="tag gold">🔥 热门</span>
+        </div>
+        <h3>Excel 透视表十分钟入门（附可复用模板）</h3>
+        <p class="sum">从零讲透视表的四个区域，配三张真实业务样表，看完就能自己拉出月度经营看板。</p>
+        <div class="author">
+          <div class="avatar">钱</div>
+          <div>
+            <p class="name">钱七</p>
+            <p class="meta">数据组 · 05-20</p>
+          </div>
+        </div>
+        <div class="stats">
+          <span class="s">👁 5.2k</span>
+          <span class="s">🔖 688</span>
+          <span class="s rating">⭐ 4.9 (204)</span>
+          <span class="s">💬 0</span>
+        </div>
+      </article>
+
+      <!-- 卡片 3 -->
+      <article class="glass card">
+        <div class="tags">
+          <span class="tag cyan">⚡ 效率工具</span>
+          <span class="tag muted">技能</span>
+          <span class="tag gold">🔥 热门</span>
+        </div>
+        <h3>周报自动汇总助手（多协作平台通用）</h3>
+        <p class="sum">把散落在群里的日报按人聚合成周报初稿，省掉每周五两小时的复制粘贴。</p>
+        <div class="author">
+          <div class="avatar">孙</div>
+          <div>
+            <p class="name">孙八</p>
+            <p class="meta">运营部 · 05-28</p>
+          </div>
+        </div>
+        <div class="stats">
+          <span class="s">👁 4.5k</span>
+          <span class="s">🔖 553</span>
+          <span class="s rating">⭐ 4.6 (158)</span>
+          <span class="s">💬 0</span>
+        </div>
+      </article>
+
+      <!-- 卡片 4 -->
+      <article class="glass card">
+        <div class="tags">
+          <span class="tag gold">🤖 自动化脚本</span>
+          <span class="tag muted">技能</span>
+          <span class="tag gold">🔥 热门</span>
+        </div>
+        <h3>一键批量重命名文件的 Python 脚本</h3>
+        <p class="sum">按日期、序号、关键字规则批量重命名，支持预览与回滚，处理上千个文件只要几秒。</p>
+        <div class="author">
+          <div class="avatar">张</div>
+          <div>
+            <p class="name">张三</p>
+            <p class="meta">科技部 · 05-12</p>
+          </div>
+        </div>
+        <div class="stats">
+          <span class="s">👁 3.8k</span>
+          <span class="s">🔖 412</span>
+          <span class="s rating">⭐ 4.8 (126)</span>
+          <span class="s">💬 0</span>
+        </div>
+      </article>
+
+      <!-- 卡片 5 -->
+      <article class="glass card">
+        <div class="tags">
+          <span class="tag cyan">📊 数据分析</span>
+          <span class="tag muted">经验</span>
+        </div>
+        <h3>SQL 慢查询排查手册</h3>
+        <p class="sum">从执行计划看起，一步步定位慢在哪；附 8 个真实案例的前后对比。</p>
+        <div class="author">
+          <div class="avatar">钱</div>
+          <div>
+            <p class="name">钱七</p>
+            <p class="meta">数据组 · 05-09</p>
+          </div>
+        </div>
+        <div class="stats">
+          <span class="s">👁 3.6k</span>
+          <span class="s">🔖 471</span>
+          <span class="s rating">⭐ 4.7 (142)</span>
+          <span class="s">💬 0</span>
+        </div>
+      </article>
+
+      <!-- 卡片 6 -->
+      <article class="glass card">
+        <div class="tags">
+          <span class="tag cyan">✨ AI 提效</span>
+          <span class="tag muted">经验</span>
+        </div>
+        <h3>用 AI 做会议纪要的完整流程</h3>
+        <p class="sum">录音转文字后怎么提炼决议、待办和责任人，附一套可直接用的提示词。</p>
+        <div class="author">
+          <div class="avatar">冯</div>
+          <div>
+            <p class="name">冯十二</p>
+            <p class="meta">客服中心 · 05-15</p>
+          </div>
+        </div>
+        <div class="stats">
+          <span class="s">👁 2.9k</span>
+          <span class="s">🔖 338</span>
+          <span class="s rating">⭐ 4.5 (96)</span>
+          <span class="s">💬 0</span>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- ===== 移动端底栏（与首页同源） ===== -->
+  <nav class="bottombar">
+    <a href="#">🏠<span>首页</span></a>
+    <a href="#" class="active">🧭<span>发现</span></a>
+    <a href="#">➕<span>发布</span></a>
+    <a href="#">👤<span>我的</span></a>
+  </nav>
+
+</body>
+</html>

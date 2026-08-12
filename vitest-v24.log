@@ -1,0 +1,57 @@
+[2m16:52:59[22m [33m[1m[vite][22m[39m [33mwarning: `esbuild` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `oxc` instead.[39m
+[2m16:52:59[22m [33m[1m[vite][22m[39m [33mwarning: `optimizeDeps.esbuildOptions` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `optimizeDeps.rolldownOptions` instead.[39m
+[33mBoth esbuild and oxc options were set. oxc options will be used and esbuild options will be ignored.[39m The following esbuild options were set: `{ jsx: 'automatic', jsxImportSource: undefined }`
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.10 [39m[90mD:/workbuddy-tmp/skill-community-demo[39m
+
+[90mstderr[2m | src/data/repository.write.test.js[2m > [22m[2mrepository 写函数成功路径（v2.2，假 supabase）[2m > [22m[2mdeleteDraft / markNotificationRead / markAllNotificationsRead 成功返回 ok:true
+[22m[39m[repository] markAllNotificationsRead 失败： __vite_ssr_import_0__.supabase.from(...).update(...).or is not a function
+
+[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[31mx[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m [ src/pages/pages.smoke.test.jsx ][22m
+[31m[1mError[22m: Cannot find package 'react-router-dom' imported from D:/workbuddy-tmp/skill-community-demo/src/pages/pages.smoke.test.jsx[39m
+[36m [2m❯[22m src/pages/pages.smoke.test.jsx:[2m12:1[22m[39m
+    [90m 10|[39m [35mimport[39m [33mReact[39m [35mfrom[39m [32m'react'[39m[33m;[39m
+    [90m 11|[39m [35mimport[39m { renderToString } [35mfrom[39m [32m'react-dom/server'[39m[33m;[39m
+    [90m 12|[39m [35mimport[39m { [33mMemoryRouter[39m } [35mfrom[39m [32m'react-router-dom'[39m[33m;[39m
+    [90m   |[39m [31m^[39m
+    [90m 13|[39m import { ThemeProvider, StyledEngineProvider } from '@mui/material/sty…
+    [90m 14|[39m [35mimport[39m [33mAppLayout[39m [35mfrom[39m [32m'../App.jsx'[39m[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/data/repository.write.test.js[2m > [22mrepository 写函数成功路径（v2.2，假 supabase）[2m > [22mdeleteDraft / markNotificationRead / markAllNotificationsRead 成功返回 ok:true
+[31m[1mAssertionError[22m: expected { ok: false, …(1) } to deeply equal { ok: true }[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  {[22m
+[32m-   "ok": true,[39m
+[31m+   "error": "__vite_ssr_import_0__.supabase.from(...).update(...).or is not a function",[39m
+[31m+   "ok": false,[39m
+[2m  }[22m
+
+[36m [2m❯[22m src/data/repository.write.test.js:[2m194:46[22m[39m
+    [90m192|[39m     [34mexpect[39m([35mawait[39m [34mdeleteDraft[39m([32m'd1'[39m))[33m.[39m[34mtoEqual[39m({ ok[33m:[39m [35mtrue[39m })[33m;[39m
+    [90m193|[39m     [34mexpect[39m([35mawait[39m [34mmarkNotificationRead[39m([32m'n1'[39m))[33m.[39m[34mtoEqual[39m({ ok[33m:[39m [35mtrue[39m })[33m;[39m
+    [90m194|[39m     [34mexpect[39m([35mawait[39m [34mmarkAllNotificationsRead[39m())[33m.[39m[34mtoEqual[39m({ ok[33m:[39m [35mtrue[39m })[33m;[39m
+    [90m   |[39m                                              [31m^[39m
+    [90m195|[39m   })[33m;[39m
+    [90m196|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m3 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m97 passed[39m[22m[90m (98)[39m
+[2m   Start at [22m 16:52:59
+[2m   Duration [22m 5.75s[2m (transform 814ms, setup 206ms, import 1.13s, tests 88ms, environment 1ms)[22m
+
+EXIT=1

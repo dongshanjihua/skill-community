@@ -1,0 +1,5 @@
+  TCP    0.0.0.0:4173           0.0.0.0:0              LISTENING       9324
+  TCP    127.0.0.1:9223         0.0.0.0:0              LISTENING       23548
+  TCP    [::]:4173              [::]:0                 LISTENING       9324
+  TCP    [::1]:4173             [::]:0                 LISTENING       16020
+  TCP    [::1]:9223             [::]:0                 LISTENING       14172

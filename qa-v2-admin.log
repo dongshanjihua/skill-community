@@ -1,0 +1,5 @@
+AFTER_NAV=/admin PATH= /login
+HEADER_TEXT= NO_HEADER
+HAS_ADMIN_TEXT_IN_BODY= false
+=== LOGS (0) ===
+EXIT=0

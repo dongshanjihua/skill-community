@@ -1,0 +1,199 @@
+[2m17:26:17[22m [33m[1m[vite][22m[39m [33mwarning: `esbuild` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `oxc` instead.[39m
+[2m17:26:17[22m [33m[1m[vite][22m[39m [33mwarning: `optimizeDeps.esbuildOptions` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `optimizeDeps.rolldownOptions` instead.[39m
+[33mBoth esbuild and oxc options were set. oxc options will be used and esbuild options will be ignored.[39m The following esbuild options were set: `{ jsx: 'automatic', jsxImportSource: undefined }`
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.10 [39m[90mD:/workbuddy-tmp/skill-community-demo[39m
+
+[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/ 首页：品牌区 + 分类墙 + 侧栏 Top10
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/discover 发现页：搜索区 + 分类筛选
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/login 登录页：欢迎语
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/publish 发布页：3 步式顶栏 + 返回 + 发布主操作
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/profile 个人主页：编辑资料入口 + 我的发布 tab
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/admin 管理后台：管理员（注入 admin）可看到审核队列
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m/post/p01 详情页：加载期出骨架屏（SSR 不跑 effect），渲染链路不报错
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[90mstderr[2m | src/pages/pages.smoke.test.jsx[2m > [22m[2m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m[2m未知路径回落到首页，不白屏
+[22m[39mWarning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at AppProvider (D:/workbuddy-tmp/skill-community-demo/src/state/AppContext.jsx:24:24)
+    at Router (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (D:\workbuddy-tmp\skill-community-demo\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+    at DefaultPropsProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\DefaultPropsProvider\DefaultPropsProvider.js:18:3)
+    at RtlProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\RtlProvider\index.js:19:7)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\private-theming\node\ThemeProvider\ThemeProvider.js:39:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\system\ThemeProvider\ThemeProvider.js:53:5)
+    at ThemeProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\material\node\styles\ThemeProvider.js:21:14)
+    at StyledEngineProvider (D:\workbuddy-tmp\skill-community-demo\node_modules\@mui\styled-engine\node\StyledEngineProvider\StyledEngineProvider.js:38:5)
+
+[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 8 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/ 首页：品牌区 + 分类墙 + 侧栏 Top10
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/discover 发现页：搜索区 + 分类筛选
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/login 登录页：欢迎语
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/publish 发布页：3 步式顶栏 + 返回 + 发布主操作
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/profile 个人主页：编辑资料入口 + 我的发布 tab
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/admin 管理后台：管理员（注入 admin）可看到审核队列
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m/post/p01 详情页：加载期出骨架屏（SSR 不跑 effect），渲染链路不报错
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m页面渲染冒烟（MemoryRouter + 当前路由）[2m > [22m未知路径回落到首页，不白屏
+[31m[1mReferenceError[22m: document is not defined[39m
+[90m [2m❯[22m document node_modules/@remix-run/router/history.ts:[2m609:17[22m[39m
+[90m [2m❯[22m getUrlBasedHistory node_modules/@remix-run/router/history.ts:[2m381:9[22m[39m
+[90m [2m❯[22m createBrowserHistory node_modules/react-router-dom/index.tsx:[2m796:25[22m[39m
+[90m [2m❯[22m renderWithHooks node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5662:16[22m[39m
+[90m [2m❯[22m renderIndeterminateComponent node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5736:15[22m[39m
+[90m [2m❯[22m renderElement node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5961:7[22m[39m
+[90m [2m❯[22m renderNodeDestructiveImpl node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m6119:11[22m[39m
+[90m [2m❯[22m renderNodeDestructive node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m6091:14[22m[39m
+[90m [2m❯[22m renderIndeterminateComponent node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5790:7[22m[39m
+[90m [2m❯[22m renderElement node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5961:7[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m4 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[31m8 failed[39m[22m[2m | [22m[1m[32m98 passed[39m[22m[90m (106)[39m
+[2m   Start at [22m 17:26:17
+[2m   Duration [22m 2.22s[2m (transform 809ms, setup 92ms, import 2.44s, tests 106ms, environment 1ms)[22m
+
+EXIT=1

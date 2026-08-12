@@ -1,0 +1,218 @@
+[2m15:09:49[22m [33m[1m[vite][22m[39m [33mwarning: `esbuild` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `oxc` instead.[39m
+[2m15:09:49[22m [33m[1m[vite][22m[39m [33mwarning: `optimizeDeps.esbuildOptions` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `optimizeDeps.rolldownOptions` instead.[39m
+[33mBoth esbuild and oxc options were set. oxc options will be used and esbuild options will be ignored.[39m The following esbuild options were set: `{ jsx: 'automatic', jsxImportSource: undefined }`
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.10 [39m[90mD:/workbuddy-tmp/skill-community-demo[39m
+
+[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[31mx[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[32m·[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m[33m[39m[31mx[39m
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 30 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m公开页 home 可正常渲染
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m公开页 discover 可正常渲染
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m公开页 login 可正常渲染
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m登录后页面 publish 可正常渲染
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m登录后页面 profile 可正常渲染
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m登录后页面 admin 可正常渲染
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m详情页可渲染指定内容（SSR 下先出骨架屏，验证渲染链路不报错）
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m登录页不挂载常规导航（独立全屏布局）
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m普通用户进入管理后台显示无权限态而非崩溃
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m管理员进入管理后台可看到审核队列
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m未知视图回落到首页，不白屏
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m首页右侧栏四张卡片均随首页一起渲染
+[41m[1m FAIL [22m[49m src/pages/pages.smoke.test.jsx[2m > [22m7 个页面渲染冒烟[2m > [22m发现页搜索无结果时渲染空态文案
+[31m[1mError[22m: useNavigate() may be used only in the context of a <Router> component.[39m
+[90m [2m❯[22m Object.invariant [as UNSAFE_invariant] node_modules/@remix-run/router/history.ts:[2m494:10[22m[39m
+[90m [2m❯[22m invariant node_modules/react-router/lib/hooks.tsx:[2m189:2[22m[39m
+[90m [2m❯[22m useNavigateUnstable node_modules/react-router/lib/hooks.tsx:[2m185:45[22m[39m
+[36m [2m❯[22m AppProvider src/state/AppContext.jsx:[2m25:26[22m[39m
+    [90m 23|[39m     initialOverrides ? { ...initialState, ...initialOverrides } : init…
+    [90m 24|[39m   )[33m;[39m
+    [90m 25|[39m   [35mconst[39m routerNavigate [33m=[39m [34museNavigate[39m()[33m;[39m
+    [90m   |[39m                          [31m^[39m
+    [90m 26|[39m   [35mconst[39m { user[33m:[39m authUser } [33m=[39m [34museAuth[39m()[33m;[39m
+    [90m 27|[39m
+[90m [2m❯[22m renderWithHooks node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5662:16[22m[39m
+[90m [2m❯[22m renderIndeterminateComponent node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5736:15[22m[39m
+[90m [2m❯[22m renderElement node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m5961:7[22m[39m
+[90m [2m❯[22m renderNodeDestructiveImpl node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m6119:11[22m[39m
+[90m [2m❯[22m renderNodeDestructive node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m6091:14[22m[39m
+[90m [2m❯[22m renderNode node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:[2m6274:12[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m发布拦截与提交（detectSensitiveWords / PUBLISH_BLOCKED / PUBLISH_POST）[2m > [22m发布后跳转「我的」、写入审计日志与待审通知
+[31m[1mAssertionError[22m: expected undefined to be 'profile' // Object.is equality[39m
+
+[32m- Expected:[39m
+"profile"
+
+[31m+ Received:[39m
+undefined
+
+[36m [2m❯[22m src/state/reducer.test.js:[2m249:23[22m[39m
+    [90m247|[39m     [35mconst[39m state [33m=[39m [34mloggedIn[39m()[33m;[39m
+    [90m248|[39m     const next = reducer(state, { type: 'PUBLISH_POST', post: draftPos…
+    [90m249|[39m     [34mexpect[39m(next[33m.[39mview)[33m.[39m[34mtoBe[39m([32m'profile'[39m)[33m;[39m
+    [90m   |[39m                       [31m^[39m
+    [90m250|[39m     [34mexpect[39m(next[33m.[39mauditLog[33m.[39mlength)[33m.[39m[34mtoBe[39m(state[33m.[39mauditLog[33m.[39mlength [33m+[39m [34m1[39m)[33m;[39m
+    [90m251|[39m     [34mexpect[39m(next[33m.[39mauditLog[[34m0[39m][33m.[39maction)[33m.[39m[34mtoBe[39m([32m'提交'[39m)[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m受保护视图清单包含 publish / profile / admin
+[31m[1mAssertionError[22m: expected undefined to deeply equal ArrayContaining{…}[39m
+
+[32m- Expected:[39m
+ArrayContaining [
+  "publish",
+  "profile",
+  "admin",
+]
+
+[31m+ Received:[39m
+undefined
+
+[36m [2m❯[22m src/state/reducer.test.js:[2m363:33[22m[39m
+    [90m361|[39m describe('权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）', …
+    [90m362|[39m   [34mit[39m([32m'受保护视图清单包含 publish / profile / admin'[39m[33m,[39m () [33m=>[39m {
+    [90m363|[39m     expect(AUTH_REQUIRED_VIEWS).toEqual(expect.arrayContaining(['publi…
+    [90m   |[39m                                 [31m^[39m
+    [90m364|[39m   })[33m;[39m
+    [90m365|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m未登录访问 publish 被拦截到 login
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m未登录访问 profile 被拦截到 login
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m未登录访问 admin 被拦截到 login
+[31m[1mTypeError[22m: resolveNavigateView is not a function[39m
+[36m [2m❯[22m src/state/reducer.test.js:[2m367:12[22m[39m
+    [90m365|[39m
+    [90m366|[39m   it.each(['publish', 'profile', 'admin'])('未登录访问 %s 被拦截到 login', (vie…
+    [90m367|[39m     [34mexpect[39m([34mresolveNavigateView[39m(initialState[33m,[39m view))[33m.[39m[34mtoBe[39m([32m'login'[39m)[33m;[39m
+    [90m   |[39m            [31m^[39m
+    [90m368|[39m     const next = reducer(initialState, { type: 'NAVIGATE', view: resol…
+    [90m369|[39m     [34mexpect[39m(next[33m.[39mview)[33m.[39m[34mtoBe[39m([32m'login'[39m)[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m公开视图 home 未登录也可直接访问
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m公开视图 discover 未登录也可直接访问
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m公开视图 status 未登录也可直接访问
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m公开视图 demo 未登录也可直接访问
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m公开视图 login 未登录也可直接访问
+[31m[1mTypeError[22m: resolveNavigateView is not a function[39m
+[36m [2m❯[22m src/state/reducer.test.js:[2m373:12[22m[39m
+    [90m371|[39m
+    [90m372|[39m   it.each(['home', 'discover', 'status', 'demo', 'login'])('公开视图 %s 未登…
+    [90m373|[39m     [34mexpect[39m([34mresolveNavigateView[39m(initialState[33m,[39m view))[33m.[39m[34mtoBe[39m(view)[33m;[39m
+    [90m   |[39m            [31m^[39m
+    [90m374|[39m     expect(reducer(initialState, { type: 'NAVIGATE', view }).view).toB…
+    [90m375|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m登录后 publish 可正常进入
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m登录后 profile 可正常进入
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22m登录后 admin 可正常进入
+[31m[1mTypeError[22m: resolveNavigateView is not a function[39m
+[36m [2m❯[22m src/state/reducer.test.js:[2m379:12[22m[39m
+    [90m377|[39m   it[33m.[39m[34meach[39m([[32m'publish'[39m[33m,[39m [32m'profile'[39m[33m,[39m [32m'admin'[39m])([32m'登录后 %s 可正常进入'[39m[33m,[39m (view) [33m=>[39m {
+    [90m378|[39m     [35mconst[39m state [33m=[39m [34mloggedIn[39m()[33m;[39m
+    [90m379|[39m     [34mexpect[39m([34mresolveNavigateView[39m(state[33m,[39m view))[33m.[39m[34mtoBe[39m(view)[33m;[39m
+    [90m   |[39m            [31m^[39m
+    [90m380|[39m     [34mexpect[39m([34mreducer[39m(state[33m,[39m { type[33m:[39m [32m'NAVIGATE'[39m[33m,[39m view })[33m.[39mview)[33m.[39m[34mtoBe[39m(view)[33m;[39m
+    [90m381|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22mLOGIN 写入登录态与角色，并跳转指定视图
+[31m[1mAssertionError[22m: expected { isLoggedIn: false, role: 'user' } to deeply equal { isLoggedIn: true, role: 'admin' }[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  {[22m
+[32m-   "isLoggedIn": true,[39m
+[32m-   "role": "admin",[39m
+[31m+   "isLoggedIn": false,[39m
+[31m+   "role": "user",[39m
+[2m  }[22m
+
+[36m [2m❯[22m src/state/reducer.test.js:[2m385:23[22m[39m
+    [90m383|[39m   [34mit[39m([32m'LOGIN 写入登录态与角色，并跳转指定视图'[39m[33m,[39m () [33m=>[39m {
+    [90m384|[39m     const next = reducer(initialState, { type: 'LOGIN', role: 'admin',…
+    [90m385|[39m     [34mexpect[39m(next[33m.[39mauth)[33m.[39m[34mtoEqual[39m({ isLoggedIn[33m:[39m [35mtrue[39m[33m,[39m role[33m:[39m [32m'admin'[39m })[33m;[39m
+    [90m   |[39m                       [31m^[39m
+    [90m386|[39m     [34mexpect[39m(next[33m.[39mview)[33m.[39m[34mtoBe[39m([32m'admin'[39m)[33m;[39m
+    [90m387|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22mLOGOUT 清空登录态并回到首页，随后受限视图再次被拦截
+[31m[1mAssertionError[22m: expected undefined to be 'home' // Object.is equality[39m
+
+[32m- Expected:[39m
+"home"
+
+[31m+ Received:[39m
+undefined
+
+[36m [2m❯[22m src/state/reducer.test.js:[2m393:22[22m[39m
+    [90m391|[39m     [35mconst[39m out [33m=[39m [34mreducer[39m(loggedInState[33m,[39m { type[33m:[39m [32m'LOGOUT'[39m })[33m;[39m
+    [90m392|[39m     [34mexpect[39m(out[33m.[39mauth)[33m.[39m[34mtoEqual[39m({ isLoggedIn[33m:[39m [35mfalse[39m[33m,[39m role[33m:[39m [32m'user'[39m })[33m;[39m
+    [90m393|[39m     [34mexpect[39m(out[33m.[39mview)[33m.[39m[34mtoBe[39m([32m'home'[39m)[33m;[39m
+    [90m   |[39m                      [31m^[39m
+    [90m394|[39m     [34mexpect[39m([34mresolveNavigateView[39m(out[33m,[39m [32m'admin'[39m))[33m.[39m[34mtoBe[39m([32m'login'[39m)[33m;[39m
+    [90m395|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22mSET_ROLE 只切换角色、不改变登录状态
+[31m[1mAssertionError[22m: expected { isLoggedIn: true, role: 'user' } to deeply equal { isLoggedIn: true, role: 'admin' }[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  {[22m
+[2m    "isLoggedIn": true,[22m
+[32m-   "role": "admin",[39m
+[31m+   "role": "user",[39m
+[2m  }[22m
+
+[36m [2m❯[22m src/state/reducer.test.js:[2m399:23[22m[39m
+    [90m397|[39m   [34mit[39m([32m'SET_ROLE 只切换角色、不改变登录状态'[39m[33m,[39m () [33m=>[39m {
+    [90m398|[39m     const next = reducer(loggedIn(), { type: 'SET_ROLE', role: 'admin'…
+    [90m399|[39m     [34mexpect[39m(next[33m.[39mauth)[33m.[39m[34mtoEqual[39m({ isLoggedIn[33m:[39m [35mtrue[39m[33m,[39m role[33m:[39m [32m'admin'[39m })[33m;[39m
+    [90m   |[39m                       [31m^[39m
+    [90m400|[39m   })[33m;[39m
+    [90m401|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/30]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/state/reducer.test.js[2m > [22m权限门（AUTH_REQUIRED_VIEWS / resolveNavigateView / NAVIGATE）[2m > [22mNAVIGATE 记忆最近的信息流视图，详情页返回可回到该视图
+[31m[1mAssertionError[22m: expected undefined to be 'detail' // Object.is equality[39m
+
+[32m- Expected:[39m
+"detail"
+
+[31m+ Received:[39m
+undefined
+
+[36m [2m❯[22m src/state/reducer.test.js:[2m405:27[22m[39m
+    [90m403|[39m     const onDiscover = reducer(initialState, { type: 'NAVIGATE', view:…
+    [90m404|[39m     const onDetail = reducer(onDiscover, { type: 'OPEN_POST', postId: …
+    [90m405|[39m     [34mexpect[39m(onDetail[33m.[39mview)[33m.[39m[34mtoBe[39m([32m'detail'[39m)[33m;[39m
+    [90m   |[39m                           [31m^[39m
+    [90m406|[39m     [34mexpect[39m(onDetail[33m.[39mselectedPostId)[33m.[39m[34mtoBe[39m([32m'p01'[39m)[33m;[39m
+    [90m407|[39m     [35mconst[39m back [33m=[39m [34mreducer[39m(onDetail[33m,[39m { type[33m:[39m [32m'BACK_TO_FEED'[39m })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/30]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m2 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m [1m[31m30 failed[39m[22m[2m | [22m[1m[32m66 passed[39m[22m[90m (96)[39m
+[2m   Start at [22m 15:09:50
+[2m   Duration [22m 2.31s[2m (transform 802ms, setup 0ms, import 2.45s, tests 91ms, environment 0ms)[22m
+

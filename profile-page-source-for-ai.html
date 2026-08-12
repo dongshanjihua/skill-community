@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>技能内享 · 我的页（源码供美化）</title>
+<style>
+  :root{
+    --mist:#E3F4F8; --glass:rgba(255,255,255,0.72); --glass-thin:rgba(255,255,255,0.56);
+    --cyan:#7AAEC0; --cyan-deep:#2F6274; --ink:#3D6E7F; --ink-strong:#1f1f1f; --gold:#F0C28A; --gold-deep:#B08337;
+  }
+  *{box-sizing:border-box;} html,body{height:100%;}
+  body{margin:0;background-color:var(--mist);color:var(--ink-strong);
+    font-family:'Sarasa Gothic SC','Sarasa Gothic','PingFang SC','Microsoft YaHei','Hiragino Sans GB',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(60% 50% at 18% 12%, rgba(122,174,192,0.28), transparent 60%),
+      radial-gradient(55% 45% at 88% 22%, rgba(240,194,138,0.20), transparent 60%),
+      radial-gradient(50% 50% at 70% 92%, rgba(122,174,192,0.18), transparent 60%);}
+  .shell{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:20px 16px 40px;}
+  .glass{background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.6);box-shadow:0 10px 28px rgba(0,0,0,0.12);}
+  .ink{color:var(--ink-strong);} .sub{color:var(--ink);}
+  .fade-up{animation:mood-fade-up 320ms ease both;}
+  @keyframes mood-fade-up{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+  .panel{border-radius:28px;padding:24px 28px;}
+  @media(min-width:640px){.panel{padding:32px 40px;}}
+  .tag{display:inline-flex;align-items:center;gap:4px;border-radius:999px;font-weight:500;font-size:12px;padding:3px 10px;line-height:18px;}
+  .tag.cyan{background:rgba(122,174,192,0.18);color:#2F6274;border:1px solid rgba(122,174,192,0.45);}
+  .tag.gold{background:rgba(240,194,138,0.24);color:#8A5F22;border:1px solid rgba(240,194,138,0.55);}
+  .tag.muted{background:rgba(61,110,127,0.12);color:#3D6E7F;border:1px solid rgba(61,110,127,0.28);}
+  .avatar{width:64px;height:64px;border-radius:999px;color:#fff;font-size:24px;font-weight:700;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#7AAEC0,#5EC7D9);}
+  .count-btn{border:0;border-radius:16px;cursor:pointer;padding:12px 8px;text-align:center;transition:.2s;
+    background:rgba(255,255,255,0.55);box-shadow:inset 0 0 0 1px rgba(255,255,255,0.6);}
+  .count-btn.active{background:rgba(122,174,192,0.22);box-shadow:inset 0 0 0 1px rgba(122,174,192,0.5);}
+  /* 卡片网格 */
+  .grid{display:grid;grid-template-columns:1fr;gap:16px;}
+  @media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr);}}
+  .card{border-radius:24px;padding:20px;display:flex;flex-direction:column;height:100%;
+    background:var(--glass);border:1px solid rgba(255,255,255,0.6);box-shadow:0 10px 28px rgba(0,0,0,0.12);}
+  .card h3{margin:0;font-size:16px;font-weight:800;line-height:24px;}
+  .card p.sum{margin:8px 0 0;font-size:14px;line-height:24px;color:var(--ink);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .card .author{display:flex;align-items:center;gap:10px;margin-top:16px;}
+  .card .author .a-avatar{width:32px;height:32px;border-radius:999px;color:#fff;font-size:12px;font-weight:700;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#7AAEC0,#5EC7D9);}
+  .card .stats{display:flex;align-items:center;gap:16px;margin-top:16px;padding-top:12px;border-top:1px solid rgba(122,174,192,0.24);font-size:12px;color:var(--ink);}
+  .note{margin:10px 0 0;border-radius:12px;padding:12px 16px;font-size:12px;line-height:20px;background:rgba(240,194,138,0.18);color:#8A5F22;}
+</style>
+</head>
+<body>
+<main class="shell fade-up flex-col gap-5">
+
+  <!-- 个人信息 -->
+  <section class="glass panel">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;">
+      <div class="avatar">张</div>
+      <div style="flex:1;min-width:200px;">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+          <h1 class="ink" style="margin:0;font-size:20px;font-weight:800;">张三</h1>
+          <span class="tag cyan">科技部</span>
+          <span class="tag muted">普通用户</span>
+        </div>
+        <p class="sub" style="margin:8px 0 0;font-size:13px;">高级工程师 · 加入社区于 2023-04-08</p>
+      </div>
+      <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink);">
+        <input type="checkbox" /> 管理员身份（演示开关）
+      </label>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px;">
+      <button class="count-btn active"><p class="ink" style="margin:0;font-size:18px;font-weight:800;">4</p><p class="sub" style="margin:0;font-size:11px;">我的发布</p></button>
+      <button class="count-btn"><p class="ink" style="margin:0;font-size:18px;font-weight:800;">0</p><p class="sub" style="margin:0;font-size:11px;">收藏</p></button>
+      <button class="count-btn"><p class="ink" style="margin:0;font-size:18px;font-weight:800;">2</p><p class="sub" style="margin:0;font-size:11px;">评价</p></button>
+      <button class="count-btn"><p class="ink" style="margin:0;font-size:18px;font-weight:800;">3</p><p class="sub" style="margin:0;font-size:11px;">评分</p></button>
+      <button class="count-btn"><p class="ink" style="margin:0;font-size:18px;font-weight:800;">2</p><p class="sub" style="margin:0;font-size:11px;">草稿</p></button>
+      <button class="count-btn"><p class="ink" style="margin:0;font-size:18px;font-weight:800;">0</p><p class="sub" style="margin:0;font-size:11px;">已撤回</p></button>
+    </div>
+  </section>
+
+  <!-- 我的发布 -->
+  <section class="glass panel">
+    <p style="margin:0 0 20px;font-size:15px;font-weight:700;color:var(--ink-strong);">我的发布（4）</p>
+    <div class="grid">
+      <article class="card">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span class="tag gold">🤖 自动化脚本</span><span class="tag muted">技能</span></div>
+        <h3>一键批量重命名文件的 Python 脚本</h3>
+        <p class="sum">按日期、序号、关键字规则批量重命名，支持预览与回滚，处理上千个文件只要几秒。</p>
+        <div class="author"><div class="a-avatar">张</div><div><p style="margin:0;font-size:13px;font-weight:600;color:var(--ink-strong);">张三</p><p class="sub" style="margin:0;font-size:11px;">科技部 · 05-12</p></div></div>
+        <div class="stats"><span>👁 3.8k</span><span>🔖 412</span><span style="color:#B08337;">⭐ 4.8 (126)</span></div>
+      </article>
+      <article class="card">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span class="tag cyan">✨ AI 提效</span><span class="tag muted">技能</span><span class="tag gold">🔥 热门</span></div>
+        <h3>Prompt 模板库：写周报、写方案、写复盘</h3>
+        <p class="sum">沉淀了 38 条经过实战打磨的提示词模板，每条都标了适用场景和失败案例。</p>
+        <div class="author"><div class="a-avatar">张</div><div><p style="margin:0;font-size:13px;font-weight:600;color:var(--ink-strong);">张三</p><p class="sub" style="margin:0;font-size:11px;">科技部 · 06-02</p></div></div>
+        <div class="stats"><span>👁 6.9k</span><span>🔖 902</span><span style="color:#B08337;">⭐ 4.7 (271)</span></div>
+      </article>
+      <article class="card">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span class="tag gold">🤖 自动化脚本</span><span class="tag muted">技能</span></div>
+        <h3>前端埋点自查脚本</h3>
+        <p class="sum">上线前跑一遍，检查埋点是否漏报、重复报、参数缺失，输出一份体检报告。</p>
+        <div class="author"><div class="a-avatar">张</div><div><p style="margin:0;font-size:13px;font-weight:600;color:var(--ink-strong);">张三</p><p class="sub" style="margin:0;font-size:11px;">科技部 · 05-30</p></div></div>
+        <div class="stats"><span>👁 1.4k</span><span>🔖 176</span><span style="color:#B08337;">⭐ 4.5 (47)</span></div>
+      </article>
+      <article class="card">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;"><span class="tag cyan">✨ AI 提效</span><span class="tag muted">经验</span></div>
+        <h3>用 AI 批量生成测试用例的经验</h3>
+        <p class="sum">从需求文档直接产出用例骨架，人工只补边界场景，用例编写时间下降六成。</p>
+        <div class="author"><div class="a-avatar">张</div><div><p style="margin:0;font-size:13px;font-weight:600;color:var(--ink-strong);">张三</p><p class="sub" style="margin:0;font-size:11px;">科技部 · 06-18</p></div></div>
+        <div class="note">审核中 · 当前仅你本人可见</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 状态说明 -->
+  <section class="glass panel" style="border-radius:24px;">
+    <p class="ink" style="margin:0 0 12px;font-size:14px;font-weight:600;">内容状态说明</p>
+    <div style="display:flex;flex-wrap:gap:10px;">
+      <span class="tag cyan">正常</span>
+      <span class="tag gold">🔥 热门</span>
+      <span class="tag" style="background:rgba(214,162,74,0.18);color:#8A6013;border:1px solid rgba(214,162,74,0.45);">待审核</span>
+      <span class="tag danger">已拒绝</span>
+      <span class="tag muted">已撤回</span>
+      <span class="tag danger">已下架</span>
+    </div>
+  </section>
+
+  <!-- 其余 tab（评价 / 评分 / 草稿 / 收藏 / 已撤回）结构同「我的发布」，数据见 mockData：MY_REVIEWS / MY_RATINGS / DRAFTS / favorites -->
+</main>
+</body>
+</html>

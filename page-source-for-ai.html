@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill 内享 - 内部技能社区（首页主结构）</title>
+  <style>
+    /* ===== MoodOS 设计系统 ===== */
+    :root {
+      --bg: #e3f4f8;
+      --ink: #1f1f1f;
+      --sub: #3d6e7f;
+      --cyan: #7aaec0;
+      --cyan-dark: #2f6274;
+      --gold: #f0c28a;
+      --gold-dark: #8a5f22;
+      --glass: rgba(255, 255, 255, 0.72);
+      --glass-deep: rgba(255, 255, 255, 0.84);
+      --glass-thin: rgba(255, 255, 255, 0.56);
+      --border: rgba(255, 255, 255, 0.6);
+      --shadow: 0 10px 28px rgba(31, 31, 31, 0.1);
+      --shadow-hover: 0 16px 40px rgba(31, 31, 31, 0.14);
+      --radius-xl: 32px;
+      --radius-lg: 24px;
+      --radius-md: 20px;
+      --radius-sm: 16px;
+      --radius-xs: 12px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button { font-family: inherit; cursor: pointer; }
+
+    /* ===== 玻璃卡片 ===== */
+    .glass {
+      background: var(--glass);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+    }
+    .glass-deep {
+      background: var(--glass-deep);
+      backdrop-filter: blur(24px);
+      border: 1px solid rgba(255,255,255,0.7);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-hover);
+    }
+    .glass-thin {
+      background: var(--glass-thin);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.55);
+      border-radius: var(--radius-sm);
+    }
+
+    /* ===== 标签 ===== */
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .tag-cyan { background: rgba(122,174,192,0.16); color: var(--cyan-dark); }
+    .tag-gold { background: rgba(240,194,138,0.22); color: var(--gold-dark); }
+    .tag-muted { background: rgba(31,31,31,0.06); color: var(--sub); }
+
+    /* ===== 顶栏 ===== */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      padding: 12px 16px 0;
+      background: var(--bg);
+    }
+    .top-header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+    .brand-icon {
+      width: 36px; height: 36px;
+      display: grid; place-items: center;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--cyan) 0%, #5ec7d9 100%);
+      color: #fff; font-weight: 700; font-size: 16px;
+    }
+    .brand-text { text-align: left; }
+    .brand-title { font-size: 15px; font-weight: 700; color: var(--ink); margin: 0; }
+    .brand-desc { font-size: 11px; color: var(--sub); margin: 0; }
+    .top-nav {
+      display: none;
+      flex: 1;
+      align-items: center;
+      gap: 4px;
+      margin-left: 8px;
+    }
+    .nav-pill {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--sub);
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .nav-pill.active {
+      background: rgba(122,174,192,0.20);
+      color: var(--cyan-dark);
+      box-shadow: inset 0 0 0 1px rgba(122,174,192,0.45);
+    }
+    .top-actions { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--cyan) 0%, #5ec7d9 100%); color: #fff; }
+    .btn-outline { background: transparent; color: var(--cyan-dark); box-shadow: inset 0 0 0 1px rgba(122,174,192,0.55); }
+
+    /* ===== 主布局 ===== */
+    .shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .main-feed { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+    .sidebar {
+      width: 100%;
+      display: flex; flex-direction: column; gap: 20px;
+    }
+
+    @media (min-width: 1024px) {
+      .shell { flex-direction: row; padding: 24px; gap: 32px; }
+      .sidebar { width: 360px; flex-shrink: 0; position: sticky; top: 80px; align-self: flex-start; }
+      .top-nav { display: flex; }
+    }
+
+    /* ===== 品牌区 ===== */
+    .hero { position: relative; overflow: hidden; padding: 24px; }
+    .hero-glow {
+      position: absolute; right: -64px; top: -80px;
+      width: 256px; height: 256px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(240,194,138,0.34) 0%, rgba(240,194,138,0) 70%);
+      pointer-events: none;
+    }
+    .hero h1 { font-size: 28px; font-weight: 700; margin: 16px 0 0; }
+    .hero p { color: var(--sub); font-size: 15px; line-height: 1.75; margin: 12px 0 0; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 24px; }
+    @media (min-width: 640px) { .stat-grid { grid-template-columns: repeat(4, 1fr); } }
+    .stat-cell {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(255,255,255,0.55);
+      border: 1px solid rgba(255,255,255,0.6);
+    }
+    .stat-value { font-size: 18px; font-weight: 700; margin: 0; }
+    .stat-label { font-size: 12px; color: var(--sub); margin: 4px 0 0; }
+
+    /* ===== 分类区 ===== */
+    .section-title-wrap { margin-bottom: 14px; }
+    .section-title { font-size: 17px; font-weight: 700; margin: 0; display: flex; align-items: center; gap: 6px; }
+    .section-desc { font-size: 13px; color: var(--sub); margin: 6px 0 0; }
+    .section-extra { float: right; font-size: 13px; color: var(--sub); }
+    .category-list { display: flex; flex-wrap: wrap; gap: 10px; }
+    .category-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: none;
+      background: var(--glass-thin);
+      color: var(--cyan-dark);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* ===== 待审提示 ===== */
+    .pending-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 16px 20px;
+      background: rgba(240,194,138,0.20);
+      border: 1px solid rgba(240,194,138,0.42);
+    }
+
+    /* ===== 卡片网格 ===== */
+    .card-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 640px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .post-card {
+      padding: 20px;
+      display: flex; flex-direction: column;
+      transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+    }
+    .post-card:hover { transform: translateY(-3px); background: rgba(255,255,255,0.86); box-shadow: var(--shadow-hover); }
+    .post-meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 10px; }
+    .post-title { font-size: 16px; font-weight: 700; line-height: 1.5; margin: 0; }
+    .post-summary { font-size: 14px; color: var(--sub); line-height: 1.7; margin: 10px 0 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .owner-note {
+      margin-top: 12px; padding: 8px 12px;
+      border-radius: var(--radius-xs);
+      background: rgba(240,194,138,0.18);
+      color: var(--gold-dark);
+      font-size: 12px; line-height: 1.6;
+    }
+    .author-row { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
+    .avatar {
+      width: 32px; height: 32px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--cyan) 0%, #5ec7d9 100%);
+      color: #fff; font-size: 12px; font-weight: 700;
+      flex-shrink: 0;
+    }
+    .author-name { font-size: 13px; font-weight: 600; margin: 0; }
+    .author-info { font-size: 11px; color: var(--sub); margin: 2px 0 0; }
+    .stats-row {
+      display: flex; align-items: center; gap: 16px;
+      margin-top: 16px; padding-top: 12px;
+      border-top: 1px solid rgba(122,174,192,0.24);
+      color: var(--sub); font-size: 12px;
+    }
+
+    /* ===== 边界说明 ===== */
+    .boundary-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) { .boundary-grid { grid-template-columns: repeat(2, 1fr); } }
+    .boundary-card { padding: 20px; }
+    .boundary-card.do { background: rgba(122,174,192,0.14); border: 1px solid rgba(122,174,192,0.3); }
+    .boundary-card.dont { background: rgba(240,194,138,0.16); border: 1px solid rgba(240,194,138,0.36); }
+    .boundary-card h4 { font-size: 14px; font-weight: 700; margin: 0; }
+    .boundary-card ul { margin: 10px 0 0; padding-left: 18px; font-size: 13px; color: var(--sub); line-height: 1.8; }
+
+    /* ===== 侧栏 ===== */
+    .sidebar-card { padding: 20px; }
+    .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+    .card-head h3 { font-size: 15px; font-weight: 700; margin: 0; display: flex; align-items: center; gap: 6px; }
+    .card-head p { font-size: 11.5px; color: var(--sub); line-height: 1.5; margin: 6px 0 0; }
+    .rank-badge {
+      width: 24px; height: 24px; border-radius: 10px;
+      display: grid; place-items: center;
+      font-size: 12px; font-weight: 700; flex-shrink: 0;
+    }
+    .rank-hot { background: linear-gradient(135deg, var(--gold) 0%, #f5d6ac 100%); color: #7a4e12; }
+    .rank-normal { background: rgba(122,174,192,0.18); color: var(--cyan-dark); }
+    .sidebar-row {
+      display: flex; align-items: center; gap: 10px;
+      width: 100%; padding: 8px 10px;
+      border-radius: var(--radius-xs);
+      border: none; background: transparent;
+      text-align: left; font-size: 13.5px;
+      transition: background .2s ease;
+    }
+    .sidebar-row:hover { background: rgba(255,255,255,0.7); }
+    .sidebar-row .row-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; }
+    .sidebar-row .row-metric { font-size: 11.5px; color: var(--sub); flex-shrink: 0; }
+    .sidebar-row .row-sub { display: block; font-size: 11.5px; color: var(--sub); margin-top: 2px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .safety-card {
+      background: rgba(240,194,138,0.20);
+      border: 1px solid rgba(240,194,138,0.42);
+      padding: 16px;
+    }
+    .safety-title { font-size: 12.5px; font-weight: 700; color: var(--gold-dark); margin: 0; }
+    .safety-text { font-size: 11.5px; color: var(--gold-dark); line-height: 1.6; margin: 6px 0 0; }
+
+    /* ===== 底栏（移动端） ===== */
+    .bottom-nav {
+      position: fixed; left: 0; right: 0; bottom: 0;
+      padding: 12px 16px;
+      z-index: 30;
+    }
+    .bottom-nav-inner {
+      max-width: 480px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 12px;
+    }
+    .bottom-tab {
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      flex: 1; padding: 4px 2px;
+      border: none; background: transparent; color: var(--sub); font-size: 11px;
+    }
+    .bottom-tab.active { color: var(--cyan-dark); font-weight: 700; }
+    .bottom-tab .active-bar { width: 16px; height: 3px; border-radius: 2px; background: var(--cyan); margin-top: 2px; }
+    .publish-btn {
+      width: 44px; height: 44px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--cyan) 0%, #5ec7d9 100%);
+      color: #fff; border: none;
+      box-shadow: 0 8px 20px rgba(94,199,217,0.36);
+    }
+    .bottom-spacer { height: 80px; }
+    @media (min-width: 1024px) { .bottom-nav, .bottom-spacer { display: none; } }
+
+    /* ===== 小图标（SVG） ===== */
+    .icon { width: 16px; height: 16px; display: inline-block; vertical-align: middle; }
+  </style>
+</head>
+<body>
+
+<!-- 顶栏 -->
+<header class="top-header">
+  <div class="top-header-inner glass-deep">
+    <button class="brand">
+      <span class="brand-icon">享</span>
+      <span class="brand-text">
+        <p class="brand-title">Skill 内享</p>
+        <p class="brand-desc">内部技能社区 · 演示原型</p>
+      </span>
+    </button>
+
+    <nav class="top-nav">
+      <button class="nav-pill active">🏠 首页</button>
+      <button class="nav-pill">🔍 发现</button>
+      <button class="nav-pill">➕ 发布</button>
+      <button class="nav-pill">👤 我的</button>
+      <button class="nav-pill">🛡️ 管理台</button>
+    </nav>
+
+    <div class="top-actions">
+      <span class="tag tag-cyan">普通用户</span>
+      <button class="btn btn-primary">🔑 登录</button>
+    </div>
+  </div>
+</header>
+
+<!-- 主体 -->
+<div class="shell">
+  <!-- 左：信息流 -->
+  <main class="main-feed">
+
+    <!-- 品牌区 -->
+    <section class="hero glass">
+      <div class="hero-glow"></div>
+      <div style="position:relative;">
+        <span class="tag tag-gold">内部社区 · 演示原型</span>
+        <h1>Skill 内享</h1>
+        <p>
+          把散落在各部门的<strong>工具、脚本与经验</strong>，沉淀成一处可检索、可复用、可评价的公共资产——
+          让做过一遍的事，不用第二个人再踩一次坑。
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary">🔍 去发现好用的 Skill</button>
+          <button class="btn btn-outline">➕ 分享我的经验</button>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-cell"><p class="stat-value">23 条</p><p class="stat-label">沉淀内容</p></div>
+          <div class="stat-cell"><p class="stat-value">8 类</p><p class="stat-label">覆盖分类</p></div>
+          <div class="stat-cell"><p class="stat-value">6.8 万</p><p class="stat-label">累计阅读</p></div>
+          <div class="stat-cell"><p class="stat-value">10 个</p><p class="stat-label">参与部门</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 分类导航 -->
+    <section>
+      <div class="section-title-wrap">
+        <span class="section-extra">全部内容 →</span>
+        <h2 class="section-title">按分类逛一逛</h2>
+        <p class="section-desc">点击分类直接进入发现页，已自动带上筛选条件</p>
+      </div>
+      <div class="category-list">
+        <button class="category-chip">⚡ 效率工具 <span style="font-weight:400">4</span></button>
+        <button class="category-chip">📊 数据分析 <span style="font-weight:400">4</span></button>
+        <button class="category-chip">🤖 自动化脚本 <span style="font-weight:400">4</span></button>
+        <button class="category-chip">🎨 设计素材 <span style="font-weight:400">3</span></button>
+        <button class="category-chip">📄 文档模板 <span style="font-weight:400">4</span></button>
+        <button class="category-chip">🛡️ 安全合规 <span style="font-weight:400">4</span></button>
+        <button class="category-chip">✨ AI 提效 <span style="font-weight:400">3</span></button>
+        <button class="category-chip">🌱 新人指南 <span style="font-weight:400">3</span></button>
+      </div>
+    </section>
+
+    <!-- 待审提示 -->
+    <section class="pending-bar glass" style="border-radius:20px;">
+      <div>
+        <p style="margin:0;font-size:14px;font-weight:700;">你有 2 条内容正在审核中</p>
+        <p style="margin:4px 0 0;font-size:12px;color:var(--sub);">审核期间仅你本人可见，通过后会自动出现在全员信息流里。</p>
+      </div>
+      <button class="btn btn-outline">查看我的发布</button>
+    </section>
+
+    <!-- 本周精选 -->
+    <section>
+      <div class="section-title-wrap">
+        <h2 class="section-title">✨ 本周精选</h2>
+        <p class="section-desc">按阅读量与评分综合排出的高价值内容</p>
+      </div>
+      <div class="card-grid">
+        <!-- p01 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">🤖 自动化脚本</span>
+            <span class="tag tag-muted">技能</span>
+            <span class="tag tag-cyan" style="background:rgba(122,174,192,0.22);">精选</span>
+          </div>
+          <h3 class="post-title">一键批量重命名文件的 Python 脚本</h3>
+          <p class="post-summary">按日期、序号、关键字规则批量重命名，支持预览与回滚，处理上千个文件只要几秒。</p>
+          <div class="author-row">
+            <div class="avatar">张</div>
+            <div>
+              <p class="author-name">张三</p>
+              <p class="author-info">科技部 · 2026-05-12</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 3,820</span>
+            <span>🔖 412</span>
+            <span style="color:var(--gold-dark)">⭐ 4.8 (126)</span>
+            <span>💬 4</span>
+          </div>
+        </article>
+
+        <!-- p02 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">📊 数据分析</span>
+            <span class="tag tag-muted">技能</span>
+            <span class="tag tag-cyan" style="background:rgba(122,174,192,0.22);">精选</span>
+          </div>
+          <h3 class="post-title">Excel 透视表十分钟入门（附可复用模板）</h3>
+          <p class="post-summary">从零讲透视表的四个区域，配三张真实业务样表，看完就能自己拉出月度经营看板。</p>
+          <div class="author-row">
+            <div class="avatar">钱</div>
+            <div>
+              <p class="author-name">钱七</p>
+              <p class="author-info">数据组 · 2026-05-20</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 5,210</span>
+            <span>🔖 688</span>
+            <span style="color:var(--gold-dark)">⭐ 4.9 (204)</span>
+            <span>💬 3</span>
+          </div>
+        </article>
+
+        <!-- p03 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">⚡ 效率工具</span>
+            <span class="tag tag-muted">技能</span>
+            <span class="tag tag-cyan" style="background:rgba(122,174,192,0.22);">精选</span>
+          </div>
+          <h3 class="post-title">周报自动汇总助手（多协作平台通用）</h3>
+          <p class="post-summary">把散落在群里的日报按人聚合成周报初稿，省掉每周五两小时的复制粘贴。</p>
+          <div class="author-row">
+            <div class="avatar">孙</div>
+            <div>
+              <p class="author-name">孙八</p>
+              <p class="author-info">运营部 · 2026-05-28</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 4,460</span>
+            <span>🔖 553</span>
+            <span style="color:var(--gold-dark)">⭐ 4.6 (158)</span>
+            <span>💬 3</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 最新沉淀 -->
+    <section>
+      <div class="section-title-wrap">
+        <span class="section-extra">查看更多 →</span>
+        <h2 class="section-title">最新沉淀</h2>
+        <p class="section-desc">来自各部门同事的持续分享</p>
+      </div>
+      <div class="card-grid">
+        <!-- p05 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">🌱 新人指南</span>
+            <span class="tag tag-muted">经验</span>
+          </div>
+          <h3 class="post-title">新人入职第一周该做的 12 件事</h3>
+          <p class="post-summary">HR 视角整理的入职清单，从工位、权限到第一次一对一沟通，按天排好了。</p>
+          <div class="author-row">
+            <div class="avatar">王</div>
+            <div>
+              <p class="author-name">王五</p>
+              <p class="author-info">HR · 2026-04-18</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 3,120</span>
+            <span>🔖 401</span>
+            <span style="color:var(--gold-dark)">⭐ 4.5 (98)</span>
+            <span>💬 2</span>
+          </div>
+        </article>
+
+        <!-- p06 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">🎨 设计素材</span>
+            <span class="tag tag-muted">技能</span>
+          </div>
+          <h3 class="post-title">内部设计规范组件包（含源文件）</h3>
+          <p class="post-summary">统一的按钮、表单、卡片、图表样式，覆盖亮暗两套主题，标注了间距与圆角规则。</p>
+          <div class="author-row">
+            <div class="avatar">郑</div>
+            <div>
+              <p class="author-name">郑十一</p>
+              <p class="author-info">设计中心 · 2026-04-25</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 2,740</span>
+            <span>🔖 356</span>
+            <span style="color:var(--gold-dark)">⭐ 4.6 (87)</span>
+            <span>💬 0</span>
+          </div>
+        </article>
+
+        <!-- p07 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">🛡️ 安全合规</span>
+            <span class="tag tag-muted">技能</span>
+          </div>
+          <h3 class="post-title">合同评审要点清单 v3</h3>
+          <p class="post-summary">法务整理的 47 条评审要点，按合同类型分组，标注了「必须改」与「可协商」。</p>
+          <div class="author-row">
+            <div class="avatar">吴</div>
+            <div>
+              <p class="author-name">吴十</p>
+              <p class="author-info">法务部 · 2026-04-30</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 1,980</span>
+            <span>🔖 244</span>
+            <span style="color:var(--gold-dark)">⭐ 4.4 (63)</span>
+            <span>💬 0</span>
+          </div>
+        </article>
+
+        <!-- p08 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">📄 文档模板</span>
+            <span class="tag tag-muted">技能</span>
+          </div>
+          <h3 class="post-title">项目立项文档模板（含评审 checklist）</h3>
+          <p class="post-summary">一份能过评审的立项文档长什么样，模板里每个章节都写了填写提示。</p>
+          <div class="author-row">
+            <div class="avatar">孙</div>
+            <div>
+              <p class="author-name">孙八</p>
+              <p class="author-info">运营部 · 2026-05-06</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 2,330</span>
+            <span>🔖 289</span>
+            <span style="color:var(--gold-dark)">⭐ 4.3 (71)</span>
+            <span>💬 0</span>
+          </div>
+        </article>
+
+        <!-- p09 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">📊 数据分析</span>
+            <span class="tag tag-muted">经验</span>
+          </div>
+          <h3 class="post-title">SQL 慢查询排查手册</h3>
+          <p class="post-summary">从执行计划看起，一步步定位慢在哪；附 8 个真实案例的前后对比。</p>
+          <div class="author-row">
+            <div class="avatar">钱</div>
+            <div>
+              <p class="author-name">钱七</p>
+              <p class="author-info">数据组 · 2026-05-09</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 3,560</span>
+            <span>🔖 471</span>
+            <span style="color:var(--gold-dark)">⭐ 4.7 (142)</span>
+            <span>💬 2</span>
+          </div>
+        </article>
+
+        <!-- p10 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">✨ AI 提效</span>
+            <span class="tag tag-muted">经验</span>
+          </div>
+          <h3 class="post-title">用 AI 做会议纪要的完整流程</h3>
+          <p class="post-summary">录音转文字后怎么提炼决议、待办和责任人，附一套可直接用的提示词。</p>
+          <div class="author-row">
+            <div class="avatar">冯</div>
+            <div>
+              <p class="author-name">冯十二</p>
+              <p class="author-info">客服中心 · 2026-05-15</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 2,910</span>
+            <span>🔖 338</span>
+            <span style="color:var(--gold-dark)">⭐ 4.5 (96)</span>
+            <span>💬 0</span>
+          </div>
+        </article>
+
+        <!-- p11 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">🤖 自动化脚本</span>
+            <span class="tag tag-muted">技能</span>
+          </div>
+          <h3 class="post-title">报销单据自动填充脚本</h3>
+          <p class="post-summary">把发票信息表一键转成报销系统要求的导入格式，字段校验不通过会直接标红。</p>
+          <div class="author-row">
+            <div class="avatar">周</div>
+            <div>
+              <p class="author-name">周九</p>
+              <p class="author-info">财务部 · 2026-05-18</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 1,670</span>
+            <span>🔖 208</span>
+            <span style="color:var(--gold-dark)">⭐ 4.2 (54)</span>
+            <span>💬 0</span>
+          </div>
+        </article>
+
+        <!-- p12 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">🛡️ 安全合规</span>
+            <span class="tag tag-muted">技能</span>
+          </div>
+          <h3 class="post-title">数据脱敏工具（纯本地运行）</h3>
+          <p class="post-summary">手机号、邮箱、姓名、证件号一键脱敏，支持保留格式，方便做测试数据。</p>
+          <div class="author-row">
+            <div class="avatar">李</div>
+            <div>
+              <p class="author-name">李四</p>
+              <p class="author-info">风控部 · 2026-05-22</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 2,480</span>
+            <span>🔖 397</span>
+            <span style="color:var(--gold-dark)">⭐ 4.8 (111)</span>
+            <span>💬 3</span>
+          </div>
+        </article>
+
+        <!-- p13 -->
+        <article class="post-card glass">
+          <div class="post-meta-row">
+            <span class="tag tag-cyan">⚡ 效率工具</span>
+            <span class="tag tag-muted">技能</span>
+          </div>
+          <h3 class="post-title">快捷键速查卡：Mac / Windows 双版本</h3>
+          <p class="post-summary">把日常最常用的 60 个快捷键做成一页 A4，打印出来贴显示器旁边。</p>
+          <div class="author-row">
+            <div class="avatar">赵</div>
+            <div>
+              <p class="author-name">赵六</p>
+              <p class="author-info">实习生 · 2026-05-24</p>
+            </div>
+          </div>
+          <div class="stats-row">
+            <span>👁 4,020</span>
+            <span>🔖 512</span>
+            <span style="color:var(--gold-dark)">⭐ 4.4 (133)</span>
+            <span>💬 0</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 社区边界 -->
+    <section class="glass" style="padding:24px;border-radius:var(--radius-lg);">
+      <div class="section-title-wrap">
+        <h2 class="section-title">社区做什么，不做什么</h2>
+        <p class="section-desc">边界清晰，才好推广</p>
+      </div>
+      <div class="boundary-grid">
+        <div class="boundary-card do">
+          <h4>我们做</h4>
+          <ul>
+            <li>内容沉淀：技能与经验统一收口，可检索</li>
+            <li>质量筛选：评分、收藏、评论形成自然排序</li>
+            <li>获取导航：给出仓库链接、下载入口与导入指引</li>
+            <li>合规兜底：敏感词拦截 + 人工审核 + 审计留痕</li>
+          </ul>
+        </div>
+        <div class="boundary-card dont">
+          <h4>我们不做</h4>
+          <ul>
+            <li>不托管、不安装、不代为运行任何 Skill</li>
+            <li>不接管任何业务系统账号与数据权限</li>
+            <li>不替代既有的技术文档平台与工单流程</li>
+            <li>不承诺内容的生产可用性，使用者自行评估</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右：侧栏 -->
+  <aside class="sidebar">
+
+    <!-- Top 10 -->
+    <div class="sidebar-card glass">
+      <div class="card-head">
+        <div>
+          <h3>✨ 今日 Skill Top 10</h3>
+          <p>每日更新 · 综合收藏 / 下载 / 复用 / 更新活跃度</p>
+        </div>
+        <span class="tag tag-gold">🔥 热榜</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:2px;">
+        <button class="sidebar-row"><span class="rank-badge rank-hot">1</span><span class="row-title">Prompt 模板库：写周报、写方案、写复盘</span><span class="row-metric">902 收藏</span></button>
+        <button class="sidebar-row"><span class="rank-badge rank-hot">2</span><span class="row-title">我做了三年风控模型的踩坑记录</span><span class="row-metric">831 收藏</span></button>
+        <button class="sidebar-row"><span class="rank-badge rank-hot">3</span><span class="row-title">Excel 透视表十分钟入门（附可复用模板）</span><span class="row-metric">688 收藏</span></button>
+        <button class="sidebar-row"><span class="rank-badge rank-normal">4</span><span class="row-title">周报自动汇总助手（多协作平台通用）</span><span class="row-metric">553 收藏</span></button>
+        <button class="sidebar-row"><span class="rank-badge rank-normal">5</span><span class="row-title">快捷键速查卡：Mac / Windows 双版本</span><span class="row-metric">512 收藏</span></button>
+      </div>
+      <p style="margin:12px 0 0;font-size:11px;color:var(--sub);border-top:1px solid rgba(122,174,192,0.24);padding-top:10px;">基于后端实时行为数据计算的每日榜单。</p>
+    </div>
+
+    <!-- 推荐 -->
+    <div class="sidebar-card glass">
+      <div class="card-head">
+        <div>
+          <h3>⭐ 为你推荐</h3>
+          <p>根据你近期浏览与所在部门生成</p>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:2px;">
+        <button class="sidebar-row">
+          <span class="row-title">
+            一键批量重命名文件的 Python 脚本
+            <span class="row-sub">自动化脚本 · 科技部-张三</span>
+          </span>
+          <span class="row-metric">→</span>
+        </button>
+        <button class="sidebar-row">
+          <span class="row-title">
+            SQL 慢查询排查手册
+            <span class="row-sub">数据分析 · 数据组-钱七</span>
+          </span>
+          <span class="row-metric">→</span>
+        </button>
+        <button class="sidebar-row">
+          <span class="row-title">
+            新人入职第一周该做的 12 件事
+            <span class="row-sub">新人指南 · HR-王五</span>
+          </span>
+          <span class="row-metric">→</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 热门标签 -->
+    <div class="sidebar-card glass">
+      <div class="card-head">
+        <div>
+          <h3>🔍 热门标签</h3>
+          <p>最近一周被检索最多的关键词</p>
+        </div>
+      </div>
+      <div class="tag-list">
+        <span class="tag tag-cyan">周报</span>
+        <span class="tag tag-cyan">数据分析</span>
+        <span class="tag tag-cyan">自动化</span>
+        <span class="tag tag-cyan">合规报送</span>
+        <span class="tag tag-cyan">新人指南</span>
+        <span class="tag tag-cyan">设计素材</span>
+        <span class="tag tag-cyan">安全边界</span>
+        <span class="tag tag-cyan">AI 提效</span>
+      </div>
+    </div>
+
+    <!-- 安全提示 -->
+    <div class="safety-card glass" style="border-radius:var(--radius-sm);">
+      <p class="safety-title">🛡️ 安全与边界</p>
+      <p class="safety-text">社区不托管、不安装、不运行 Skill，仅做获取导航；内容均为本地虚构样例，非真实接口数据。</p>
+    </div>
+
+  </aside>
+</div>
+
+<!-- 移动端底栏 -->
+<div class="bottom-spacer"></div>
+<nav class="bottom-nav">
+  <div class="bottom-nav-inner glass-deep" style="border-radius:32px;">
+    <button class="bottom-tab active">🏠<span>首页</span><span class="active-bar"></span></button>
+    <button class="bottom-tab">🔍<span>发现</span><span class="active-bar" style="background:transparent;"></span></button>
+    <button class="publish-btn">➕</button>
+    <button class="bottom-tab">👤<span>我的</span><span class="active-bar" style="background:transparent;"></span></button>
+    <button class="bottom-tab">⋯<span>更多</span><span class="active-bar" style="background:transparent;"></span></button>
+  </div>
+</nav>
+
+</body>
+</html>

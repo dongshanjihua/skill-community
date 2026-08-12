@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+dist-qa2
+dist-qa3
+.verify-dist
+.qa2-verify
+.vite
+*.local
+# 环境变量（含密钥，禁止提交；.env.example 模板例外，保留跟踪）
+.env
+.env.local
+!.env.example
+.DS_Store
+npm-debug.log*

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>技能内享 · 详情页（源码供美化）</title>
+<style>
+  :root{
+    --mist:#E3F4F8; --glass:rgba(255,255,255,0.72); --glass-thin:rgba(255,255,255,0.56); --glass-deep:rgba(255,255,255,0.84);
+    --cyan:#7AAEC0; --cyan-deep:#2F6274; --ink:#3D6E7F; --ink-strong:#1f1f1f; --gold:#F0C28A; --gold-deep:#B08337;
+  }
+  *{box-sizing:border-box;} html,body{height:100%;}
+  body{margin:0;background-color:var(--mist);color:var(--ink-strong);
+    font-family:'Sarasa Gothic SC','Sarasa Gothic','PingFang SC','Microsoft YaHei','Hiragino Sans GB',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(60% 50% at 18% 12%, rgba(122,174,192,0.28), transparent 60%),
+      radial-gradient(55% 45% at 88% 22%, rgba(240,194,138,0.20), transparent 60%),
+      radial-gradient(50% 50% at 70% 92%, rgba(122,174,192,0.18), transparent 60%);}
+  .shell{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:20px 16px 40px;}
+  .glass{background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.6);box-shadow:0 10px 28px rgba(0,0,0,0.12);}
+  .glass-thin{background:var(--glass-thin);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.55);}
+  .ink{color:var(--ink-strong);} .sub{color:var(--ink);}
+  .fade-up{animation:mood-fade-up 320ms ease both;}
+  @keyframes mood-fade-up{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+  .panel{border-radius:28px;padding:24px 28px;}
+  @media(min-width:640px){.panel{padding:32px 40px;}}
+  /* 标签 */
+  .tag{display:inline-flex;align-items:center;gap:4px;border-radius:999px;font-weight:500;font-size:12px;padding:3px 10px;line-height:18px;}
+  .tag.cyan{background:rgba(122,174,192,0.18);color:#2F6274;border:1px solid rgba(122,174,192,0.45);}
+  .tag.gold{background:rgba(240,194,138,0.24);color:#8A5F22;border:1px solid rgba(240,194,138,0.55);}
+  .tag.muted{background:rgba(61,110,127,0.12);color:#3D6E7F;border:1px solid rgba(61,110,127,0.28);}
+  .tag.danger{background:rgba(210,112,95,0.16);color:#96382A;border:1px solid rgba(210,112,95,0.42);}
+  /* 按钮 */
+  .btn{border:0;border-radius:999px;font-size:14px;font-weight:700;padding:11px 22px;cursor:pointer;font-family:inherit;transition:.2s;}
+  .btn-primary{background:linear-gradient(135deg,#7AAEC0,#5EC7D9);color:#fff;box-shadow:0 8px 20px rgba(94,199,217,0.32);}
+  .btn-primary:hover{filter:brightness(1.04);}
+  .btn-primary:disabled{opacity:.5;cursor:not-allowed;}
+  .btn-outline{background:rgba(255,255,255,0.6);color:var(--cyan-deep);box-shadow:inset 0 0 0 1px rgba(122,174,192,0.5);}
+  .btn-ghost{background:transparent;color:var(--ink);}
+  /* 统计块 */
+  .stat-box{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;border-radius:16px;padding:12px;
+    background:rgba(255,255,255,0.55);border:1px solid rgba(255,255,255,0.6);}
+  .stat-box .v{font-size:18px;font-weight:800;display:flex;align-items:center;gap:5px;}
+  .stat-box .l{font-size:11px;color:var(--ink);}
+  /* 提示条 */
+  .alert{border-radius:16px;padding:12px 16px;font-size:13px;line-height:20px;margin-top:16px;}
+  .alert.warning{background:rgba(240,194,138,0.18);color:#8A5F22;border:1px solid rgba(240,194,138,0.45);}
+  /* 链接条 */
+  .link-bar{display:flex;align-items:center;gap:8px;overflow-x:auto;border-radius:16px;padding:12px 16px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:rgba(31,31,31,0.05);color:#2F6274;}
+  /* 评论 */
+  .comment{border-radius:20px;padding:16px;background:rgba(255,255,255,0.55);border:1px solid rgba(255,255,255,0.6);}
+  .avatar{width:32px;height:32px;border-radius:999px;color:#fff;font-size:12px;font-weight:700;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#7AAEC0,#5EC7D9);}
+  .back{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-size:14px;cursor:pointer;background:transparent;border:0;}
+  h1.title{font-size:22px;line-height:32px;} @media(min-width:640px){h1.title{font-size:28px;line-height:40px;}}
+  .section-h{font-size:18px;font-weight:800;margin:0;}
+  .num-badge{width:22px;height:22px;border-radius:999px;background:rgba(122,174,192,0.24);color:#2F6274;
+    font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;}
+</style>
+</head>
+<body>
+<main class="shell fade-up flex-col gap-5">
+
+  <button class="back">← 返回列表</button>
+
+  <!-- 头部信息 -->
+  <section class="glass panel">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <span class="tag cyan">✨ AI 提效</span>
+      <span class="tag muted">技能</span>
+      <span class="tag gold">🔥 热门</span>
+      <span class="tag muted">#Prompt</span>
+      <span class="tag muted">#模板</span>
+      <span class="tag muted">#写作</span>
+    </div>
+
+    <h1 class="title ink" style="margin:16px 0 0;">Prompt 模板库：写周报、写方案、写复盘</h1>
+
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px;">
+      <div class="avatar" style="width:40px;height:40px;font-size:14px;">张</div>
+      <div>
+        <p class="ink" style="margin:0;font-size:14px;font-weight:600;">张三</p>
+        <p class="sub" style="margin:0;font-size:12px;">科技部 · 发布于 2026-06-02</p>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:gap:12px;margin-top:24px;">
+      <div class="stat-box"><span class="v">👁 6.9k</span><span class="l">阅读</span></div>
+      <div class="stat-box"><span class="v">🔖 902</span><span class="l">收藏</span></div>
+      <div class="stat-box"><span class="v" style="color:#B08337;">⭐ 4.7</span><span class="l">271 人评分</span></div>
+      <div class="stat-box"><span class="v">💬 4</span><span class="l">评价</span></div>
+    </div>
+  </section>
+
+  <!-- 正文 -->
+  <section class="glass panel">
+    <h2 class="section-h ink">内容简介</h2>
+    <p class="sub" style="margin:12px 0 0;font-size:15px;line-height:28px;">沉淀了 38 条经过实战打磨的提示词模板，每条都标了适用场景和失败案例。</p>
+
+    <h2 class="section-h ink" style="margin-top:28px;">核心要点</h2>
+    <ul class="sub" style="margin:12px 0 0;padding:0;list-style:none;font-size:15px;line-height:28px;">
+      <li style="display:flex;gap:12px;margin-bottom:10px;"><span class="num-badge">1</span><span>按「角色 + 任务 + 约束 + 输出格式」四段式统一结构</span></li>
+      <li style="display:flex;gap:12px;margin-bottom:10px;"><span class="num-badge">2</span><span>每条模板附一个正例、一个反例，说明为什么会跑偏</span></li>
+      <li style="display:flex;gap:12px;margin-bottom:10px;"><span class="num-badge">3</span><span>覆盖周报、方案、复盘、会议纪要、需求澄清五类高频场景</span></li>
+      <li style="display:flex;gap:12px;margin-bottom:10px;"><span class="num-badge">4</span><span>提供「渐进追问」话术，用于把模糊需求聊清楚</span></li>
+    </ul>
+
+    <h2 class="section-h ink" style="margin-top:28px;">使用建议</h2>
+    <p class="sub" style="margin:12px 0 0;font-size:15px;line-height:28px;">直接复制模板替换花括号内容即可。涉及业务数据时请先脱敏。</p>
+  </section>
+
+  <!-- 获取方式 -->
+  <section class="glass panel">
+    <h2 class="section-h ink">获取方式</h2>
+    <p class="sub" style="margin:8px 0 20px;font-size:13px;line-height:22px;">社区只做获取导航，不托管、不安装、不代为运行任何 Skill。以下按钮均为演示占位。</p>
+
+    <div class="link-bar">🔗 https://gitlab.internal.demo/skill-hub/prompt-library</div>
+
+    <div style="display:flex;flex-wrap:gap:12px;margin-top:20px;">
+      <button class="btn btn-primary">🔗 复制链接</button>
+      <button class="btn btn-outline">⬇ 下载 ZIP 占位</button>
+      <button class="btn btn-outline">📘 查看导入指引</button>
+    </div>
+  </section>
+
+  <!-- 互动区 -->
+  <section class="glass panel">
+    <h2 class="section-h ink">用完给个反馈</h2>
+    <p class="sub" style="margin:8px 0 20px;font-size:13px;line-height:22px;">当前为未登录态，收藏与评分会引导你先登录公司账号。</p>
+    <div style="display:flex;flex-wrap:gap:16px;align-items:center;">
+      <button class="btn btn-outline">🔖 收藏</button>
+      <div style="display:flex;align-items:center;gap:4px;background:rgba(255,255,255,0.56);border-radius:999px;padding:8px 16px;">
+        <span style="color:#B08337;font-size:20px;">★★★★☆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论区 -->
+  <section class="glass panel">
+    <h2 class="section-h ink">评价（4）</h2>
+
+    <div style="margin-top:20px;">
+      <textarea placeholder="登录后可以发表评价" rows="3" style="width:100%;border-radius:16px;border:1px solid rgba(255,255,255,0.6);
+        background:rgba(255,255,255,0.55);padding:12px;font-family:inherit;font-size:14px;color:var(--ink-strong);resize:vertical;"></textarea>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;">
+        <span class="sub" style="font-size:13px;">附带评分 ★★★★★</span>
+        <button class="btn btn-primary">发布评价</button>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:24px;">
+      <div class="comment">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+          <div class="avatar" style="width:28px;height:28px;font-size:11px;">钱</div>
+          <span class="ink" style="font-size:13px;font-weight:600;">钱七</span>
+          <span class="sub" style="font-size:11px;">数据组</span>
+          <span style="color:#B08337;font-size:12px;display:flex;align-items:center;gap:3px;">⭐ 5</span>
+          <span class="sub" style="font-size:11px;margin-left:auto;">2026-06-16 13:18</span>
+        </div>
+        <p class="ink" style="margin:10px 0 0;font-size:14px;line-height:24px;">反例部分是精华，终于知道我以前为什么老跑偏了。</p>
+      </div>
+      <div class="comment">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+          <div class="avatar" style="width:28px;height:28px;font-size:11px;">吴</div>
+          <span class="ink" style="font-size:13px;font-weight:600;">吴十</span>
+          <span class="sub" style="font-size:11px;">法务部</span>
+          <span style="color:#B08337;font-size:12px;display:flex;align-items:center;gap:3px;">⭐ 5</span>
+          <span class="sub" style="font-size:11px;margin-left:auto;">2026-06-17 10:40</span>
+        </div>
+        <p class="ink" style="margin:10px 0 0;font-size:14px;line-height:24px;">合同摘要场景我加了一条模板，已在评论区贴出，作者可以收编。</p>
+      </div>
+      <div class="comment">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+          <div class="avatar" style="width:28px;height:28px;font-size:11px;">赵</div>
+          <span class="ink" style="font-size:13px;font-weight:600;">赵六</span>
+          <span class="sub" style="font-size:11px;">实习生</span>
+          <span style="color:#B08337;font-size:12px;display:flex;align-items:center;gap:3px;">⭐ 5</span>
+          <span class="sub" style="font-size:11px;margin-left:auto;">2026-06-18 19:02</span>
+        </div>
+        <p class="ink" style="margin:10px 0 0;font-size:14px;line-height:24px;">渐进追问那套话术对新人特别友好。</p>
+      </div>
+      <div class="comment">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+          <div class="avatar" style="width:28px;height:28px;font-size:11px;">冯</div>
+          <span class="ink" style="font-size:13px;font-weight:600;">冯十二</span>
+          <span class="sub" style="font-size:11px;">客服中心</span>
+          <span style="color:#B08337;font-size:12px;display:flex;align-items:center;gap:3px;">⭐ 4</span>
+          <span class="sub" style="font-size:11px;margin-left:auto;">2026-06-19 11:35</span>
+        </div>
+        <p class="ink" style="margin:10px 0 0;font-size:14px;line-height:24px;">希望补充客服工单场景的模板。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

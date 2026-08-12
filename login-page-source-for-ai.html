@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>技能内享 · 登录页（源码供美化）</title>
+<style>
+  :root{
+    --mist:#E3F4F8; --glass:rgba(255,255,255,0.72); --glass-thin:rgba(255,255,255,0.56);
+    --cyan:#7AAEC0; --cyan-deep:#2F6274; --ink:#3D6E7F; --ink-strong:#1f1f1f; --gold:#F0C28A; --gold-deep:#B08337;
+  }
+  *{box-sizing:border-box;} html,body{height:100%;}
+  body{margin:0;background-color:var(--mist);color:var(--ink-strong);
+    font-family:'Sarasa Gothic SC','Sarasa Gothic','PingFang SC','Microsoft YaHei','Hiragino Sans GB',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(60% 50% at 18% 12%, rgba(122,174,192,0.28), transparent 60%),
+      radial-gradient(55% 45% at 88% 22%, rgba(240,194,138,0.20), transparent 60%),
+      radial-gradient(50% 50% at 70% 92%, rgba(122,174,192,0.18), transparent 60%);}
+  .shell{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:20px 16px 40px;}
+  .glass{background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.6);box-shadow:0 10px 28px rgba(0,0,0,0.12);}
+  .ink{color:var(--ink-strong);} .sub{color:var(--ink);}
+  .fade-up{animation:mood-fade-up 320ms ease both;}
+  @keyframes mood-fade-up{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+  .panel{border-radius:28px;padding:24px 28px;position:relative;overflow:hidden;}
+  @media(min-width:640px){.panel{padding:40px;}}
+  .tag{display:inline-flex;align-items:center;gap:4px;border-radius:999px;font-weight:500;font-size:12px;padding:3px 10px;line-height:18px;}
+  .tag.muted{background:rgba(61,110,127,0.12);color:#3D6E7F;border:1px solid rgba(61,110,127,0.28);}
+  .tag.success{background:rgba(95,169,140,0.18);color:#2E6B54;border:1px solid rgba(95,169,140,0.45);}
+  .btn{border:0;border-radius:999px;font-size:15px;font-weight:700;padding:13px 26px;cursor:pointer;font-family:inherit;transition:.2s;min-width:240px;}
+  .btn-primary{background:linear-gradient(135deg,#7AAEC0,#5EC7D9);color:#fff;box-shadow:0 8px 20px rgba(94,199,217,0.32);}
+  .btn-outline{background:rgba(255,255,255,0.6);color:var(--cyan-deep);box-shadow:inset 0 0 0 1px rgba(122,174,192,0.5);}
+  .btn-ghost{background:transparent;color:var(--ink);min-width:auto;font-weight:500;font-size:14px;}
+  .logo{width:64px;height:64px;border-radius:24px;color:#fff;font-size:24px;font-weight:800;
+    display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#7AAEC0,#5EC7D9);box-shadow:0 10px 28px rgba(94,199,217,0.36);}
+  .permit{display:flex;align-items:center;gap:12px;border-radius:16px;padding:12px 16px;border:1px solid rgba(255,255,255,0.6);}
+  .permit-ok{background:rgba(122,174,192,0.14);} .permit-no{background:rgba(61,110,127,0.08);}
+  .permit .badge{width:28px;height:28px;border-radius:999px;font-size:14px;font-weight:700;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;}
+  .badge.ok{background:rgba(95,169,140,0.22);color:#2E6B54;} .badge.no{background:rgba(210,112,95,0.16);color:#96382A;}
+</style>
+</head>
+<body>
+<main class="shell fade-up flex-col gap-5">
+
+  <!-- 主登录卡 -->
+  <section class="glass panel">
+    <div style="position:absolute;left:-80px;top:-96px;width:288px;height:288px;border-radius:999px;
+      background-image:radial-gradient(circle, rgba(94,199,217,0.32) 0%, rgba(94,199,217,0) 70%);"></div>
+    <div style="position:relative;max-width:560px;margin:0 auto;text-align:center;">
+      <div class="logo" style="margin:0 auto 20px;">享</div>
+      <span class="tag muted">当前状态：未登录</span>
+      <h1 class="ink" style="margin:16px 0 0;font-size:26px;font-weight:800;">欢迎来到 Skill 内享</h1>
+      <p class="sub" style="margin:12px 0 0;font-size:14px;line-height:28px;">
+        社区使用公司统一身份登录，无需单独注册账号。<br />
+        本原型为纯前端演示，点击按钮即切换为已登录态，不会发起任何真实请求。
+      </p>
+
+      <div style="display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:28px;">
+        <button class="btn btn-primary">🔐 使用公司账号登录</button>
+        <button class="btn btn-outline">🛡️ 以管理员身份登录（演示）</button>
+        <button class="btn btn-ghost">先随便逛逛</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 未登录权限 -->
+  <section class="glass panel" style="border-radius:24px;">
+    <h2 class="ink" style="margin:0;font-size:16px;font-weight:800;">未登录时能做什么</h2>
+    <p class="sub" style="margin:8px 0 16px;font-size:13px;line-height:22px;">社区内容默认对全员开放浏览，涉及个人数据与内容生产的操作才需要登录。</p>
+    <div style="display:grid;grid-template-columns:1fr;gap:10px;">
+      <div class="permit permit-ok"><span class="badge ok">✓</span><span class="ink" style="font-size:14px;">浏览首页与发现页</span></div>
+      <div class="permit permit-ok"><span class="badge ok">✓</span><span class="ink" style="font-size:14px;">查看内容详情与获取方式</span></div>
+      <div class="permit permit-no"><span class="badge no">×</span><span class="ink" style="font-size:14px;">收藏内容</span><span class="sub" style="margin-left:auto;font-size:11px;">需登录</span></div>
+      <div class="permit permit-no"><span class="badge no">×</span><span class="ink" style="font-size:14px;">打分与写评价</span><span class="sub" style="margin-left:auto;font-size:11px;">需登录</span></div>
+      <div class="permit permit-no"><span class="badge no">×</span><span class="ink" style="font-size:14px;">发布技能 / 经验</span><span class="sub" style="margin-left:auto;font-size:11px;">需登录</span></div>
+      <div class="permit permit-no"><span class="badge no">×</span><span class="ink" style="font-size:14px;">进入管理后台</span><span class="sub" style="margin-left:auto;font-size:11px;">需登录</span></div>
+    </div>
+  </section>
+
+  <!-- 账号体系说明 -->
+  <section class="glass panel" style="border-radius:24px;">
+    <div style="display:flex;align-items:flex-start;gap:12px;">
+      <span style="width:40px;height:40px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+        background:rgba(240,194,138,0.22);color:#8A5F22;font-size:18px;">👤</span>
+      <div>
+        <p class="ink" style="margin:0;font-size:14px;font-weight:600;">关于账号体系的说明</p>
+        <p class="sub" style="margin:8px 0 0;font-size:13px;line-height:24px;">
+          本原型不包含任何真实账号体系、数据库与鉴权逻辑。正式落地时的统一登录对接、权限模型、数据存储与安全合规，由后续技术团队按公司规范实施。这里只呈现产品形态与状态流转。
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

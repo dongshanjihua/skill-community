@@ -1,0 +1,15 @@
+
+> skill-community-demo@1.0.0 build
+> vite build --emptyOutDir=false
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 698 modules transformed.
+rendering chunks...
+[31mx[39m Build failed in 10.03s
+[31merror during build:
+[31mEPERM: operation not permitted, open 'D:\workbuddy-tmp\skill-community-demo\dist\assets\index-V6i1Wsav.css'[31m
+    at async open (node:internal/fs/promises:639:25)
+    at async writeFile (node:internal/fs/promises:1219:14)
+    at async Queue.work (file:///D:/workbuddy-tmp/skill-community-demo/node_modules/rollup/dist/es/shared/node-entry.js:22897:32)[39m
+EXIT=1
